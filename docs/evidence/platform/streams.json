@@ -1,0 +1,1312 @@
+{
+  "legacy": {
+    "queries": [
+      {
+        "start": 1797379904975,
+        "end": 1797379905159,
+        "rows": [
+          {
+            "project": "b455d96a-f7c3-4fb4-9393-6cb2fde4bac0",
+            "issue": "COW-3",
+            "status": "in_progress",
+            "assignee": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+            "runs": [
+              [
+                "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.712Z",
+            "comments": [],
+            "latest": [
+              1797379905131,
+              10
+            ],
+            "usage": null
+          },
+          {
+            "project": "a30d557e-1f08-4a56-aa3d-6654c166cb66",
+            "issue": "COW-4",
+            "status": "in_progress",
+            "assignee": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+            "runs": [
+              [
+                "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.720Z",
+            "comments": [],
+            "latest": [
+              1797379905131,
+              9
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797379905480,
+        "end": 1797379905585,
+        "rows": [
+          {
+            "project": "b455d96a-f7c3-4fb4-9393-6cb2fde4bac0",
+            "issue": "COW-3",
+            "status": "in_progress",
+            "assignee": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+            "runs": [
+              [
+                "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.712Z",
+            "comments": [],
+            "latest": [
+              1797379905561,
+              17
+            ],
+            "usage": null
+          },
+          {
+            "project": "a30d557e-1f08-4a56-aa3d-6654c166cb66",
+            "issue": "COW-4",
+            "status": "in_progress",
+            "assignee": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+            "runs": [
+              [
+                "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.720Z",
+            "comments": [],
+            "latest": [
+              1797379905561,
+              16
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797379905906,
+        "end": 1797379905981,
+        "rows": [
+          {
+            "project": "b455d96a-f7c3-4fb4-9393-6cb2fde4bac0",
+            "issue": "COW-3",
+            "status": "in_progress",
+            "assignee": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+            "runs": [
+              [
+                "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.712Z",
+            "comments": [],
+            "latest": [
+              1797379905933,
+              23
+            ],
+            "usage": null
+          },
+          {
+            "project": "a30d557e-1f08-4a56-aa3d-6654c166cb66",
+            "issue": "COW-4",
+            "status": "in_progress",
+            "assignee": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+            "runs": [
+              [
+                "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.720Z",
+            "comments": [],
+            "latest": [
+              1797379905934,
+              22
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797379906304,
+        "end": 1797379906400,
+        "rows": [
+          {
+            "project": "b455d96a-f7c3-4fb4-9393-6cb2fde4bac0",
+            "issue": "COW-3",
+            "status": "in_progress",
+            "assignee": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+            "runs": [
+              [
+                "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.712Z",
+            "comments": [],
+            "latest": [
+              1797379906385,
+              30
+            ],
+            "usage": null
+          },
+          {
+            "project": "a30d557e-1f08-4a56-aa3d-6654c166cb66",
+            "issue": "COW-4",
+            "status": "in_progress",
+            "assignee": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+            "runs": [
+              [
+                "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:11:34.720Z",
+            "comments": [],
+            "latest": [
+              1797379906384,
+              29
+            ],
+            "usage": null
+          }
+        ]
+      }
+    ],
+    "weekly": {
+      "usage": {
+        "input": 632,
+        "output": 1024,
+        "reason": "length"
+      },
+      "started": {
+        "run": "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+        "actor": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+        "access": 404,
+        "at": 1797379894996
+      },
+      "job": {
+        "id": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+        "identifier": "COW-3",
+        "agent": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+        "project": "b455d96a-f7c3-4fb4-9393-6cb2fde4bac0",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c"
+      },
+      "packets": 1017,
+      "first": [
+        1797379903630,
+        1
+      ],
+      "last": [
+        1797379970386,
+        1017
+      ],
+      "eventsSha256": "cd200f86c860dc32fbdf9ac04edb678bcff55e5abe0d557d6022d1dce786a355"
+    },
+    "case": {
+      "usage": {
+        "input": 588,
+        "output": 1024,
+        "reason": "length"
+      },
+      "started": {
+        "run": "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+        "actor": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+        "access": 404,
+        "at": 1797379894986
+      },
+      "job": {
+        "id": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+        "identifier": "COW-4",
+        "agent": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+        "project": "a30d557e-1f08-4a56-aa3d-6654c166cb66",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c"
+      },
+      "packets": 1014,
+      "first": [
+        1797379904611,
+        1
+      ],
+      "last": [
+        1797379970429,
+        1014
+      ],
+      "eventsSha256": "e13a8cf176d170ddb7804f25cb7d4fe5320e641fa85e5d5e341099df64109813"
+    }
+  },
+  "placeholder": {
+    "queries": [
+      {
+        "start": 1797380214604,
+        "end": 1797380214779,
+        "rows": [
+          {
+            "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+            "issue": "COW-5",
+            "status": "in_progress",
+            "assignee": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+            "runs": [
+              [
+                "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.445Z",
+            "comments": [],
+            "latest": [
+              1797380214725,
+              9
+            ],
+            "usage": null
+          },
+          {
+            "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+            "issue": "COW-6",
+            "status": "in_progress",
+            "assignee": "da100af4-548c-4982-b045-77818e2d13cc",
+            "runs": [
+              [
+                "c84651d1-fbd8-498b-a719-b2f6b5881747",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.475Z",
+            "comments": [],
+            "latest": [
+              1797380214726,
+              10
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380215100,
+        "end": 1797380215212,
+        "rows": [
+          {
+            "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+            "issue": "COW-5",
+            "status": "in_progress",
+            "assignee": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+            "runs": [
+              [
+                "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.445Z",
+            "comments": [],
+            "latest": [
+              1797380215164,
+              16
+            ],
+            "usage": null
+          },
+          {
+            "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+            "issue": "COW-6",
+            "status": "in_progress",
+            "assignee": "da100af4-548c-4982-b045-77818e2d13cc",
+            "runs": [
+              [
+                "c84651d1-fbd8-498b-a719-b2f6b5881747",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.475Z",
+            "comments": [],
+            "latest": [
+              1797380215164,
+              17
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380215534,
+        "end": 1797380215619,
+        "rows": [
+          {
+            "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+            "issue": "COW-5",
+            "status": "in_progress",
+            "assignee": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+            "runs": [
+              [
+                "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.445Z",
+            "comments": [],
+            "latest": [
+              1797380215600,
+              23
+            ],
+            "usage": null
+          },
+          {
+            "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+            "issue": "COW-6",
+            "status": "in_progress",
+            "assignee": "da100af4-548c-4982-b045-77818e2d13cc",
+            "runs": [
+              [
+                "c84651d1-fbd8-498b-a719-b2f6b5881747",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.475Z",
+            "comments": [],
+            "latest": [
+              1797380215600,
+              24
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380215942,
+        "end": 1797380216050,
+        "rows": [
+          {
+            "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+            "issue": "COW-5",
+            "status": "in_progress",
+            "assignee": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+            "runs": [
+              [
+                "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.445Z",
+            "comments": [],
+            "latest": [
+              1797380216030,
+              30
+            ],
+            "usage": null
+          },
+          {
+            "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+            "issue": "COW-6",
+            "status": "in_progress",
+            "assignee": "da100af4-548c-4982-b045-77818e2d13cc",
+            "runs": [
+              [
+                "c84651d1-fbd8-498b-a719-b2f6b5881747",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:16:48.475Z",
+            "comments": [],
+            "latest": [
+              1797380216030,
+              31
+            ],
+            "usage": null
+          }
+        ]
+      }
+    ],
+    "final": {
+      "start": 1797380217283,
+      "end": 1797380217400,
+      "rows": [
+        {
+          "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+          "issue": "COW-5",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:16:56.548Z",
+          "comments": [
+            "b8d26d6e-b71f-49dd-ae09-2b7a3226b815"
+          ],
+          "latest": [
+            1797380216401,
+            35
+          ],
+          "usage": {
+            "input": 654,
+            "output": 36,
+            "reason": "stop"
+          }
+        },
+        {
+          "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+          "issue": "COW-6",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "c84651d1-fbd8-498b-a719-b2f6b5881747",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:16:56.505Z",
+          "comments": [
+            "7d58d2cd-d619-4e74-97bb-492af4142f33"
+          ],
+          "latest": [
+            1797380216307,
+            35
+          ],
+          "usage": {
+            "input": 610,
+            "output": 36,
+            "reason": "stop"
+          }
+        }
+      ]
+    },
+    "weekly": {
+      "usage": {
+        "input": 654,
+        "output": 36,
+        "reason": "stop"
+      },
+      "started": {
+        "run": "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+        "actor": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+        "access": 404,
+        "at": 1797380208708
+      },
+      "job": {
+        "id": "3aab2582-0c69-4edc-8555-e8cc595087b4",
+        "identifier": "COW-5",
+        "agent": "3cebe761-11f2-4e58-98d2-cfe26961f26f",
+        "project": "9beb611f-bff6-4414-934c-98fe5b225838",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 96
+      },
+      "packets": 35,
+      "first": [
+        1797380214203,
+        1
+      ],
+      "last": [
+        1797380216401,
+        35
+      ],
+      "eventsSha256": "3367e6b0e95ed58dfbef0e216804050f4d5aad4e19b9f95a0eb774d157f3b41d",
+      "sha256": "3978de45e9242531a9725052d51dc88d2e1858354ff278ef123e1d6dd9869378",
+      "rejected": "## 核查\n\n已核实的内容\n\n## 缺口\n\n证据缺口\n\n## 请示\n\n请示事项"
+    },
+    "case": {
+      "usage": {
+        "input": 610,
+        "output": 36,
+        "reason": "stop"
+      },
+      "started": {
+        "run": "c84651d1-fbd8-498b-a719-b2f6b5881747",
+        "actor": "da100af4-548c-4982-b045-77818e2d13cc",
+        "access": 404,
+        "at": 1797380208730
+      },
+      "job": {
+        "id": "39857b7d-f2f7-4796-aeca-f08c19b65cc4",
+        "identifier": "COW-6",
+        "agent": "da100af4-548c-4982-b045-77818e2d13cc",
+        "project": "5d729ae9-fefc-4074-9112-9df905af0cfc",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 96
+      },
+      "packets": 35,
+      "first": [
+        1797380213293,
+        1
+      ],
+      "last": [
+        1797380216307,
+        35
+      ],
+      "eventsSha256": "3094bfd29812806868696365c68a5653112c3c227ba98e6325a7f79fdb75b840",
+      "sha256": "3978de45e9242531a9725052d51dc88d2e1858354ff278ef123e1d6dd9869378",
+      "rejected": "## 核查\n\n已核实的内容\n\n## 缺口\n\n证据缺口\n\n## 请示\n\n请示事项"
+    }
+  },
+  "cap": {
+    "stable": {
+      "start": 1797380289947,
+      "end": 1797380290158,
+      "rows": [
+        {
+          "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+          "issue": "COW-7",
+          "status": "blocked",
+          "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+          "runs": [
+            [
+              "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:17:47.243Z",
+          "comments": [
+            "82b5a641-fd41-404c-a4f1-61e02451081b"
+          ],
+          "latest": [
+            1797380266979,
+            96
+          ],
+          "usage": {
+            "input": 654,
+            "output": 96,
+            "reason": "length"
+          }
+        },
+        {
+          "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+          "issue": "COW-8",
+          "status": "blocked",
+          "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+          "runs": [
+            [
+              "aec6629f-cd83-42ef-bc43-d96fcd280791",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:17:47.278Z",
+          "comments": [
+            "c982b019-74a6-48e9-8a2b-ec8cccc2186e"
+          ],
+          "latest": [
+            1797380266895,
+            96
+          ],
+          "usage": {
+            "input": 610,
+            "output": 96,
+            "reason": "length"
+          }
+        }
+      ]
+    },
+    "queries": [
+      {
+        "start": 1797380261431,
+        "end": 1797380261619,
+        "rows": [
+          {
+            "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+            "issue": "COW-7",
+            "status": "in_progress",
+            "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+            "runs": [
+              [
+                "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.380Z",
+            "comments": [],
+            "latest": [
+              1797380261573,
+              10
+            ],
+            "usage": null
+          },
+          {
+            "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+            "issue": "COW-8",
+            "status": "in_progress",
+            "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+            "runs": [
+              [
+                "aec6629f-cd83-42ef-bc43-d96fcd280791",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.391Z",
+            "comments": [],
+            "latest": [
+              1797380261573,
+              12
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380261941,
+        "end": 1797380262062,
+        "rows": [
+          {
+            "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+            "issue": "COW-7",
+            "status": "in_progress",
+            "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+            "runs": [
+              [
+                "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.380Z",
+            "comments": [],
+            "latest": [
+              1797380262020,
+              17
+            ],
+            "usage": null
+          },
+          {
+            "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+            "issue": "COW-8",
+            "status": "in_progress",
+            "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+            "runs": [
+              [
+                "aec6629f-cd83-42ef-bc43-d96fcd280791",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.391Z",
+            "comments": [],
+            "latest": [
+              1797380262019,
+              19
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380262384,
+        "end": 1797380262475,
+        "rows": [
+          {
+            "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+            "issue": "COW-7",
+            "status": "in_progress",
+            "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+            "runs": [
+              [
+                "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.380Z",
+            "comments": [],
+            "latest": [
+              1797380262460,
+              24
+            ],
+            "usage": null
+          },
+          {
+            "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+            "issue": "COW-8",
+            "status": "in_progress",
+            "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+            "runs": [
+              [
+                "aec6629f-cd83-42ef-bc43-d96fcd280791",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.391Z",
+            "comments": [],
+            "latest": [
+              1797380262459,
+              26
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380262798,
+        "end": 1797380262905,
+        "rows": [
+          {
+            "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+            "issue": "COW-7",
+            "status": "in_progress",
+            "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+            "runs": [
+              [
+                "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.380Z",
+            "comments": [],
+            "latest": [
+              1797380262898,
+              31
+            ],
+            "usage": null
+          },
+          {
+            "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+            "issue": "COW-8",
+            "status": "in_progress",
+            "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+            "runs": [
+              [
+                "aec6629f-cd83-42ef-bc43-d96fcd280791",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:17:35.391Z",
+            "comments": [],
+            "latest": [
+              1797380262898,
+              33
+            ],
+            "usage": null
+          }
+        ]
+      }
+    ],
+    "final": {
+      "start": 1797380267850,
+      "end": 1797380267940,
+      "rows": [
+        {
+          "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+          "issue": "COW-7",
+          "status": "blocked",
+          "assignee": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+          "runs": [
+            [
+              "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:17:47.243Z",
+          "comments": [
+            "82b5a641-fd41-404c-a4f1-61e02451081b"
+          ],
+          "latest": [
+            1797380266979,
+            96
+          ],
+          "usage": {
+            "input": 654,
+            "output": 96,
+            "reason": "length"
+          }
+        },
+        {
+          "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+          "issue": "COW-8",
+          "status": "blocked",
+          "assignee": "7d3494a4-4674-4028-81bc-775e30594169",
+          "runs": [
+            [
+              "aec6629f-cd83-42ef-bc43-d96fcd280791",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:17:47.278Z",
+          "comments": [
+            "c982b019-74a6-48e9-8a2b-ec8cccc2186e"
+          ],
+          "latest": [
+            1797380266895,
+            96
+          ],
+          "usage": {
+            "input": 610,
+            "output": 96,
+            "reason": "length"
+          }
+        }
+      ]
+    },
+    "weekly": {
+      "usage": {
+        "input": 654,
+        "output": 96,
+        "reason": "length"
+      },
+      "started": {
+        "run": "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+        "actor": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+        "access": 404,
+        "at": 1797380255650
+      },
+      "job": {
+        "id": "08e4edf4-6c39-4b6d-95b4-bc2623411944",
+        "identifier": "COW-7",
+        "agent": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+        "project": "2f3a3a02-6185-42b3-9bdb-e81281b4aad3",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 96
+      },
+      "packets": 96,
+      "first": [
+        1797380261002,
+        1
+      ],
+      "last": [
+        1797380266979,
+        96
+      ],
+      "eventsSha256": "0e4e946feffe35091e44a10ddb3b0ab0e8e63ae97a31d743544ce3b655c21ee2"
+    },
+    "case": {
+      "usage": {
+        "input": 610,
+        "output": 96,
+        "reason": "length"
+      },
+      "started": {
+        "run": "aec6629f-cd83-42ef-bc43-d96fcd280791",
+        "actor": "7d3494a4-4674-4028-81bc-775e30594169",
+        "access": 404,
+        "at": 1797380255652
+      },
+      "job": {
+        "id": "ebcd8169-fe46-453e-a84e-62e8a6f6613e",
+        "identifier": "COW-8",
+        "agent": "7d3494a4-4674-4028-81bc-775e30594169",
+        "project": "a2f028e5-3c11-4cc0-9fa2-fa4973a295e4",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 96
+      },
+      "packets": 96,
+      "first": [
+        1797380258229,
+        1
+      ],
+      "last": [
+        1797380266895,
+        96
+      ],
+      "eventsSha256": "8eeb6d597a06be643778d3a63794043c26dd46c3092e5c94245cd961f098fbbc"
+    }
+  },
+  "normal": {
+    "revised": {
+      "start": 1797380776460,
+      "end": 1797380776574,
+      "rows": [
+        {
+          "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+          "issue": "COW-9",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "778bf5a5-dc10-40f6-899c-3ff4bc7e9f97",
+              "succeeded"
+            ],
+            [
+              "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:26:15.861Z",
+          "comments": [
+            "326f61c6-df15-4137-a4ae-a7966f10cf80",
+            "0c72c3c5-afc7-4e30-bb50-cd7e70ed1cf0",
+            "0a267262-d31f-4661-8bfc-62fd568a3f88"
+          ],
+          "latest": [
+            1797380388314,
+            589
+          ],
+          "usage": {
+            "input": 654,
+            "output": 595,
+            "reason": "stop"
+          }
+        },
+        {
+          "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+          "issue": "COW-10",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "363a55c4-b264-4eb4-9685-bbf550e8a111",
+              "succeeded"
+            ],
+            [
+              "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:26:07.801Z",
+          "comments": [
+            "d82806ec-4d9a-4915-900c-777137492c27",
+            "acd7577d-57c7-4847-a7fc-bce5a6cf0653",
+            "01d4fa18-7f0e-4a72-87de-5479eb747c26"
+          ],
+          "latest": [
+            1797380380553,
+            387
+          ],
+          "usage": {
+            "input": 610,
+            "output": 388,
+            "reason": "stop"
+          }
+        }
+      ]
+    },
+    "queries": [
+      {
+        "start": 1797380356141,
+        "end": 1797380356322,
+        "rows": [
+          {
+            "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+            "issue": "COW-9",
+            "status": "in_progress",
+            "assignee": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+            "runs": [
+              [
+                "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.912Z",
+            "comments": [],
+            "latest": [
+              1797380356231,
+              8
+            ],
+            "usage": null
+          },
+          {
+            "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+            "issue": "COW-10",
+            "status": "in_progress",
+            "assignee": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+            "runs": [
+              [
+                "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.922Z",
+            "comments": [],
+            "latest": [
+              1797380356301,
+              9
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380356642,
+        "end": 1797380356742,
+        "rows": [
+          {
+            "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+            "issue": "COW-9",
+            "status": "in_progress",
+            "assignee": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+            "runs": [
+              [
+                "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.912Z",
+            "comments": [],
+            "latest": [
+              1797380356694,
+              15
+            ],
+            "usage": null
+          },
+          {
+            "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+            "issue": "COW-10",
+            "status": "in_progress",
+            "assignee": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+            "runs": [
+              [
+                "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.922Z",
+            "comments": [],
+            "latest": [
+              1797380356683,
+              15
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380357063,
+        "end": 1797380357157,
+        "rows": [
+          {
+            "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+            "issue": "COW-9",
+            "status": "in_progress",
+            "assignee": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+            "runs": [
+              [
+                "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.912Z",
+            "comments": [],
+            "latest": [
+              1797380357132,
+              22
+            ],
+            "usage": null
+          },
+          {
+            "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+            "issue": "COW-10",
+            "status": "in_progress",
+            "assignee": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+            "runs": [
+              [
+                "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.922Z",
+            "comments": [],
+            "latest": [
+              1797380357132,
+              22
+            ],
+            "usage": null
+          }
+        ]
+      },
+      {
+        "start": 1797380357478,
+        "end": 1797380357562,
+        "rows": [
+          {
+            "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+            "issue": "COW-9",
+            "status": "in_progress",
+            "assignee": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+            "runs": [
+              [
+                "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.912Z",
+            "comments": [],
+            "latest": [
+              1797380357514,
+              28
+            ],
+            "usage": null
+          },
+          {
+            "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+            "issue": "COW-10",
+            "status": "in_progress",
+            "assignee": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+            "runs": [
+              [
+                "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+                "running"
+              ]
+            ],
+            "updated": "2026-12-16T00:19:14.922Z",
+            "comments": [],
+            "latest": [
+              1797380357512,
+              28
+            ],
+            "usage": null
+          }
+        ]
+      }
+    ],
+    "final": {
+      "start": 1797380389378,
+      "end": 1797380389454,
+      "rows": [
+        {
+          "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+          "issue": "COW-9",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:19:48.452Z",
+          "comments": [
+            "0a267262-d31f-4661-8bfc-62fd568a3f88"
+          ],
+          "latest": [
+            1797380388314,
+            589
+          ],
+          "usage": {
+            "input": 654,
+            "output": 595,
+            "reason": "stop"
+          }
+        },
+        {
+          "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+          "issue": "COW-10",
+          "status": "in_review",
+          "assignee": "local-board",
+          "runs": [
+            [
+              "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+              "succeeded"
+            ]
+          ],
+          "updated": "2026-12-16T00:19:40.799Z",
+          "comments": [
+            "01d4fa18-7f0e-4a72-87de-5479eb747c26"
+          ],
+          "latest": [
+            1797380380553,
+            387
+          ],
+          "usage": {
+            "input": 610,
+            "output": 388,
+            "reason": "stop"
+          }
+        }
+      ]
+    },
+    "weekly": {
+      "usage": {
+        "input": 654,
+        "output": 595,
+        "reason": "stop"
+      },
+      "started": {
+        "run": "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+        "actor": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+        "access": 404,
+        "at": 1797380355332
+      },
+      "job": {
+        "id": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+        "identifier": "COW-9",
+        "agent": "e8d69c0c-df29-42f3-874c-5046a59ca077",
+        "project": "cb6c48cc-1e8c-49f8-9bf9-fd657918ea23",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 1024
+      },
+      "packets": 589,
+      "first": [
+        1797380355753,
+        1
+      ],
+      "last": [
+        1797380388314,
+        589
+      ],
+      "eventsSha256": "742f80ebc507982f727732a10ecb06b14112cfe4e550dcf5d204fa1a2219d560",
+      "sha256": "1f1babadc5843a662301a19b13e13fa819ba6312d2b1f0fa6a736c35b93a05ff",
+      "revision": {
+        "usage": {
+          "input": 1773,
+          "output": 596,
+          "reason": "stop"
+        },
+        "link": {
+          "id": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+          "run": "778bf5a5-dc10-40f6-899c-3ff4bc7e9f97",
+          "comment": "0c72c3c5-afc7-4e30-bb50-cd7e70ed1cf0"
+        },
+        "packets": 590,
+        "first": [
+          1797380737134,
+          1
+        ],
+        "last": [
+          1797380775732,
+          590
+        ],
+        "eventsSha256": "6d2999206c0fb850ffda8a33e139ba2e5ad219f45acbe7c79dd0c7eacd1d9bab",
+        "sha256": "aba71c712ca38901890568848b64b2b7c0a458d03919ec928053cc89cc4a8f28"
+      }
+    },
+    "case": {
+      "usage": {
+        "input": 610,
+        "output": 388,
+        "reason": "stop"
+      },
+      "started": {
+        "run": "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+        "actor": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+        "access": 404,
+        "at": 1797380355332
+      },
+      "job": {
+        "id": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+        "identifier": "COW-10",
+        "agent": "86bd3e2b-e978-4923-a9d1-5e44efaf659a",
+        "project": "bd37be9a-b28a-451e-aa41-6d2ea3c76b8f",
+        "companyId": "3cbdd4d8-264d-4a0f-b707-36d1a2fa5c8c",
+        "limit": 1024
+      },
+      "packets": 387,
+      "first": [
+        1797380355753,
+        1
+      ],
+      "last": [
+        1797380380553,
+        387
+      ],
+      "eventsSha256": "0eb610a30fb179931b16236fdf57ab9bb32696572f3c3466ed022ed85f3ef9f9",
+      "sha256": "67abf27b7d3b7dfec826a71cff66f5c78ba94ff55d5ac43a1cec511029c91ef7",
+      "revision": {
+        "usage": {
+          "input": 1559,
+          "output": 380,
+          "reason": "stop"
+        },
+        "link": {
+          "id": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+          "run": "363a55c4-b264-4eb4-9685-bbf550e8a111",
+          "comment": "acd7577d-57c7-4847-a7fc-bce5a6cf0653"
+        },
+        "packets": 379,
+        "first": [
+          1797380742836,
+          1
+        ],
+        "last": [
+          1797380767624,
+          379
+        ],
+        "eventsSha256": "2c28a3d3e3db68fe31701d4c1ac3ff2f5bc9fe1dc1bcd967a7b7ddcb89fa39cc",
+        "sha256": "c1d0fe5e0dfc462746c97f703d53ced3e1247ed9b9bebadca0633804eae286fc"
+      }
+    }
+  }
+}

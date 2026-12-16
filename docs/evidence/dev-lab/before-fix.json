@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-16T10:13:36.861Z",
+  "wrongLabels": [
+    {
+      "project": "A",
+      "issue": "COW-7",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:11:11.524Z",
+      "lastEventAt": "2026-12-16T10:11:11.045Z",
+      "runId": null,
+      "artifact": "scheduled-30b217a5-fbc3-4d35-881d-fefb03160319.md",
+      "evidence": "87f8cbaa-5436-49f4-b63d-edcb0a147998",
+      "usage": null,
+      "alerts": [],
+      "pending": "返工超限待处理",
+      "next": null,
+      "blockedBy": null
+    },
+    {
+      "project": "C",
+      "issue": "COW-5",
+      "reportedStatus": "blocked",
+      "status": "blocked",
+      "updatedAt": "2026-12-16T10:03:40.606Z",
+      "lastEventAt": "2026-12-16T10:03:40.504Z",
+      "runId": null,
+      "artifact": null,
+      "evidence": "e9865aa6-896c-44ab-8d82-645e28be61c7",
+      "usage": null,
+      "alerts": [],
+      "pending": "预算待复核",
+      "next": null,
+      "blockedBy": null
+    },
+    {
+      "project": "B",
+      "issue": "COW-2",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:38.655Z",
+      "lastEventAt": "2026-12-16T10:03:34.351Z",
+      "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+      "artifact": "draft-3.md",
+      "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+      "usage": {
+        "input": 46,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "返工超限待处理",
+      "next": null,
+      "blockedBy": null
+    },
+    {
+      "project": "A",
+      "issue": "COW-1",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:36.995Z",
+      "lastEventAt": "2026-12-16T10:03:34.347Z",
+      "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+      "artifact": "draft-2.md",
+      "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+      "usage": {
+        "input": 43,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "返工超限待处理",
+      "next": null,
+      "blockedBy": null
+    }
+  ],
+  "direct": [
+    {
+      "project": "A",
+      "issue": "COW-1",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:36.995Z",
+      "lastEventAt": "2026-12-16T10:03:34.347Z",
+      "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+      "artifact": "draft-2.md",
+      "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+      "usage": {
+        "input": 43,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "客户稿待终审",
+      "next": null,
+      "blockedBy": null
+    },
+    {
+      "project": "B",
+      "issue": "COW-2",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:38.655Z",
+      "lastEventAt": "2026-12-16T10:03:34.351Z",
+      "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+      "artifact": "draft-3.md",
+      "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+      "usage": {
+        "input": 46,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "返工超限待处理",
+      "next": null,
+      "blockedBy": null
+    }
+  ],
+  "scheduled": "approval"
+}

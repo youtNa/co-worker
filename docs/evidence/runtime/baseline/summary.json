@@ -1,0 +1,188 @@
+{
+  "start": "2026-12-16T00:09:26.221Z",
+  "node": "v24.16.0",
+  "os": "darwin",
+  "sources": {
+    "verify.mjs": "824523a81f1c63695736936d8b10a68babf7d02367decc056344d6357150534c",
+    "scheduler.mjs": "35af07cf77fcc1fb1da5fd48e27857aaa04d0d22d312190c3722273f8605caa1",
+    "step.mjs": "74dba257cbc39ef015d3ff8ae94aef074642b3fd378d88ec184644355c8769df",
+    "../policies.mjs": "888c0798aa285d7e0fd83540a267fac5ce202858e1ca4b60d7f90ffeac494493"
+  },
+  "cases": {
+    "manual": {
+      "events": 30,
+      "beforeResume": "waiting",
+      "afterResume": "done",
+      "attempts": 2
+    },
+    "missing": {
+      "events": 27,
+      "beforeResume": "blocked",
+      "afterResume": "blocked",
+      "attempts": 1
+    },
+    "priority": {
+      "events": 44,
+      "urgentWaitToWriteMs": 157,
+      "lowPauseMs": 143,
+      "normalOverlapMs": 371,
+      "order": [
+        "urgent",
+        "high",
+        "low"
+      ]
+    },
+    "cancel": {
+      "events": 47,
+      "reboots": 2,
+      "retained": 1,
+      "postCancelStarts": 0,
+      "exit": "SIGKILL"
+    },
+    "timeout": {
+      "events": 18,
+      "reason": "timeout",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 2,
+      "elapsedMs": 666,
+      "lastProgressAgoMs": 563,
+      "heartbeats": 12,
+      "exit": "SIGKILL"
+    },
+    "stalled": {
+      "events": 18,
+      "reason": "stalled",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 2,
+      "elapsedMs": 531,
+      "lastProgressAgoMs": 428,
+      "heartbeats": 9,
+      "exit": "SIGKILL"
+    },
+    "repeat": {
+      "events": 24,
+      "reason": "repeat",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 3,
+      "elapsedMs": 300,
+      "lastProgressAgoMs": 193,
+      "heartbeats": 0,
+      "exit": 42
+    },
+    "consecutive": {
+      "events": 24,
+      "reason": "consecutive",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 3,
+      "elapsedMs": 242,
+      "lastProgressAgoMs": 139,
+      "heartbeats": 0,
+      "exit": 73
+    },
+    "budget": {
+      "events": 20,
+      "reason": "budget",
+      "tokens": 11,
+      "known": 11,
+      "retained": 2,
+      "attempts": 2,
+      "elapsedMs": 223,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "mixed": {
+      "events": 20,
+      "reason": "budget",
+      "tokens": null,
+      "known": 10,
+      "retained": 2,
+      "attempts": 2,
+      "elapsedMs": 215,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "rounds": {
+      "events": 25,
+      "reason": "rounds",
+      "tokens": null,
+      "known": 0,
+      "retained": 3,
+      "attempts": 3,
+      "elapsedMs": 317,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "deadline": {
+      "events": 12,
+      "alertAtMs": 413,
+      "deadlineMs": 2500,
+      "completedAfterAlertMs": 112
+    },
+    "worker": {
+      "events": 29,
+      "codes": [
+        73,
+        0,
+        73,
+        0,
+        0
+      ],
+      "versions": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "committed": 3
+    },
+    "restart": {
+      "events": 45,
+      "versions": [
+        1,
+        2,
+        2
+      ],
+      "unchanged": "d1574c02c08de59371ee49eb2a2a2e9c68f9ff9219920ea3a0c4a14da8af9fb8",
+      "feedbackApplied": 1,
+      "pendingStarts": 1,
+      "disconnectedWorkers": 2,
+      "servicePids": [
+        55699,
+        55706,
+        55710
+      ]
+    },
+    "ackgap": {
+      "events": 12,
+      "starts": 1,
+      "versions": 1,
+      "result": "done"
+    },
+    "conflict": {
+      "events": 13,
+      "starts": 1,
+      "versions": 0,
+      "result": "conflict"
+    },
+    "suspend": {
+      "events": 15,
+      "serviceOnly": true,
+      "elapsedToStopMs": 816,
+      "retained": 1
+    }
+  },
+  "end": "2026-12-16T00:09:34.383Z",
+  "traceSha256": "82043578302f68f0baf2f991bc6f029ce7a8dd538b8ce71175e33136935cade5"
+}

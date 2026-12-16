@@ -1,0 +1,32 @@
+[
+  {
+    "name": "lost-revision",
+    "at": "2026-12-16T00:25:40.000Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: revision did not finish after pending feedback"
+  },
+  {
+    "name": "blocked-at-equality",
+    "at": "2026-12-16T00:25:40.643Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: exact budget contradicted commit"
+  },
+  {
+    "name": "lost-receipt",
+    "at": "2026-12-16T00:25:41.432Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: published attempt has no recorded usage"
+  },
+  {
+    "name": "same-error-only",
+    "at": "2026-12-16T00:25:46.445Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: consecutive launched attempt 4 after limit"
+  },
+  {
+    "name": "unknown-bypasses-limit",
+    "at": "2026-12-16T00:25:52.114Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: mixed launched attempt 3 after limit"
+  }
+]

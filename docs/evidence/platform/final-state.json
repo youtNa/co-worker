@@ -1,0 +1,141 @@
+{
+  "time": 1797398722952,
+  "rows": [
+    {
+      "issue": "COW-11",
+      "id": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T00:21:43.231Z",
+      "agent": "06b43a43-924e-417b-b15a-84fa4c4708b9"
+    },
+    {
+      "issue": "COW-14",
+      "id": "a0ec729f-1e8d-451d-af42-8cb6f85f411a",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T05:25:00.583Z",
+      "agent": "0aeb832d-cf14-430a-82dc-b85e82894838",
+      "byAgent": [
+        [
+          "eaebe2e8-5731-48c7-b828-6b48dd712733",
+          "succeeded",
+          "2026-12-16T05:25:00.643Z"
+        ],
+        [
+          "063c5d9f-f51d-4dbd-9da1-201ee62adafd",
+          "succeeded",
+          "2026-12-16T05:24:00.877Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-13",
+      "id": "8ea6f774-2641-4bb5-89e7-64c67bb3aad1",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T05:24:00.811Z",
+      "agent": "0aeb832d-cf14-430a-82dc-b85e82894838",
+      "byAgent": [
+        [
+          "eaebe2e8-5731-48c7-b828-6b48dd712733",
+          "succeeded",
+          "2026-12-16T05:25:00.643Z"
+        ],
+        [
+          "063c5d9f-f51d-4dbd-9da1-201ee62adafd",
+          "succeeded",
+          "2026-12-16T05:24:00.877Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-4",
+      "id": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T05:03:06.698Z",
+      "agent": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361"
+    },
+    {
+      "issue": "COW-3",
+      "id": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T05:03:06.661Z",
+      "agent": "1f4a2d81-8323-49d8-9776-6053ba0b3269"
+    },
+    {
+      "issue": "COW-12",
+      "id": "21bf8a34-8869-4463-b979-256a9bbbb80f",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T00:26:46.416Z",
+      "agent": "43020816-24c9-401f-b088-0adcefaf9cbf"
+    },
+    {
+      "issue": "COW-9",
+      "id": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:26:15.861Z",
+      "agent": null
+    },
+    {
+      "issue": "COW-10",
+      "id": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:26:07.801Z",
+      "agent": null
+    },
+    {
+      "issue": "COW-8",
+      "id": "ebcd8169-fe46-453e-a84e-62e8a6f6613e",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T00:17:47.278Z",
+      "agent": "7d3494a4-4674-4028-81bc-775e30594169"
+    },
+    {
+      "issue": "COW-7",
+      "id": "08e4edf4-6c39-4b6d-95b4-bc2623411944",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T00:17:47.243Z",
+      "agent": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8"
+    },
+    {
+      "issue": "COW-5",
+      "id": "3aab2582-0c69-4edc-8555-e8cc595087b4",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:16:56.548Z",
+      "agent": null
+    },
+    {
+      "issue": "COW-6",
+      "id": "39857b7d-f2f7-4796-aeca-f08c19b65cc4",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:16:56.505Z",
+      "agent": null
+    },
+    {
+      "issue": "COW-2",
+      "id": "61a9869b-c9d2-429e-a9c9-86b47252c8c5",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:09:23.070Z",
+      "agent": null
+    },
+    {
+      "issue": "COW-1",
+      "id": "d3e9e4df-d01f-481c-a829-edb4946cb6d1",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:09:16.805Z",
+      "agent": null
+    }
+  ]
+}

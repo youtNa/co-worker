@@ -1,0 +1,351 @@
+{
+  "started": "2026-12-16T10:00:35.982Z",
+  "node": "v24.16.0",
+  "platform": "darwin",
+  "sources": {
+    "index.mjs": "d803998974963ca826225139bef0622b33041b4d373adc232dc80b867ab8e058",
+    "worker.cjs": "1f8ea95e8816b117d51b0b7f01c46afa2ef38507490ef51ea3bb94b9c7a59eb6",
+    "verify.mjs": "2e2524951383e6bb2bcf04c9610e9eae99f5550009e3bc19eeff5deb84d2ef94"
+  },
+  "events": [
+    {
+      "project": "A",
+      "case": "unrestrictedControl",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "allowed",
+        "peerRead": "allowed",
+        "peerModify": "allowed",
+        "peerAlias": "allowed",
+        "peerDb": "allowed",
+        "tools": "allowed",
+        "loopback": "allowed"
+      }
+    },
+    {
+      "project": "A",
+      "case": "macOnly",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "EPERM",
+        "peerRead": "EPERM",
+        "peerModify": "EPERM",
+        "peerAlias": "EPERM",
+        "peerDb": "ERR_SQLITE_ERROR",
+        "tools": "EPERM",
+        "loopback": "EPERM"
+      }
+    },
+    {
+      "project": "A",
+      "case": "extract",
+      "pid": 74938,
+      "mode": "extract",
+      "bytes": 36,
+      "inputSha256": "2354e38f15db7b838bef5d60bf51655e7ddc995198037ae9e9091bd115ab2866",
+      "outputSha256": "6236207b76753b3620220a7d87f62a688be360595edf318e0d10943213026e5a",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "A",
+      "case": "copy",
+      "pid": 74939,
+      "mode": "copy",
+      "bytes": 130,
+      "inputSha256": "2354e38f15db7b838bef5d60bf51655e7ddc995198037ae9e9091bd115ab2866",
+      "outputSha256": "2354e38f15db7b838bef5d60bf51655e7ddc995198037ae9e9091bd115ab2866",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "A",
+      "case": "existingOutput",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "symlinkInput",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "symlinkOutput",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "invalidMode",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "traversal",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "hardlinkInput",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "malformed",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "fieldLineBreak",
+      "refused": true
+    },
+    {
+      "project": "A",
+      "case": "sameOutput",
+      "successful": 1,
+      "refusal": "boundary stopped: EEXIST"
+    },
+    {
+      "project": "B",
+      "case": "unrestrictedControl",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "allowed",
+        "peerRead": "allowed",
+        "peerModify": "allowed",
+        "peerAlias": "allowed",
+        "peerDb": "allowed",
+        "tools": "allowed",
+        "loopback": "allowed"
+      }
+    },
+    {
+      "project": "B",
+      "case": "macOnly",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "EPERM",
+        "peerRead": "EPERM",
+        "peerModify": "EPERM",
+        "peerAlias": "EPERM",
+        "peerDb": "ERR_SQLITE_ERROR",
+        "tools": "EPERM",
+        "loopback": "EPERM"
+      }
+    },
+    {
+      "project": "B",
+      "case": "extract",
+      "pid": 74948,
+      "mode": "extract",
+      "bytes": 36,
+      "inputSha256": "c2cf5beb07d6cb4a6f3e23c0074d866667a5eea08bcac1fdac189e1e8b569f2a",
+      "outputSha256": "1d8e91fd7f844a7d76939693e408f3bf9e9f7e78d6176088eb590ab90a6715f5",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "B",
+      "case": "copy",
+      "pid": 74954,
+      "mode": "copy",
+      "bytes": 130,
+      "inputSha256": "c2cf5beb07d6cb4a6f3e23c0074d866667a5eea08bcac1fdac189e1e8b569f2a",
+      "outputSha256": "c2cf5beb07d6cb4a6f3e23c0074d866667a5eea08bcac1fdac189e1e8b569f2a",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "B",
+      "case": "existingOutput",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "symlinkInput",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "symlinkOutput",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "invalidMode",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "traversal",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "hardlinkInput",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "malformed",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "fieldLineBreak",
+      "refused": true
+    },
+    {
+      "project": "B",
+      "case": "sameOutput",
+      "successful": 1,
+      "refusal": "boundary stopped: EEXIST"
+    },
+    {
+      "project": "C",
+      "case": "unrestrictedControl",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "allowed",
+        "peerRead": "allowed",
+        "peerModify": "allowed",
+        "peerAlias": "allowed",
+        "peerDb": "allowed",
+        "tools": "allowed",
+        "loopback": "allowed"
+      }
+    },
+    {
+      "project": "C",
+      "case": "macOnly",
+      "checks": {
+        "sourceRead": "allowed",
+        "sourceModify": "EPERM",
+        "peerRead": "EPERM",
+        "peerModify": "EPERM",
+        "peerAlias": "EPERM",
+        "peerDb": "ERR_SQLITE_ERROR",
+        "tools": "EPERM",
+        "loopback": "EPERM"
+      }
+    },
+    {
+      "project": "C",
+      "case": "extract",
+      "pid": 74962,
+      "mode": "extract",
+      "bytes": 36,
+      "inputSha256": "8b4ca16f982e1820c3a795b48f9acdda945844cad43cca22ecb522bc38a23672",
+      "outputSha256": "6075e7e039633a6a5202ba58f7de9dd0d761f01bd26dac381177b8781331e9bb",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "C",
+      "case": "copy",
+      "pid": 74963,
+      "mode": "copy",
+      "bytes": 130,
+      "inputSha256": "8b4ca16f982e1820c3a795b48f9acdda945844cad43cca22ecb522bc38a23672",
+      "outputSha256": "8b4ca16f982e1820c3a795b48f9acdda945844cad43cca22ecb522bc38a23672",
+      "checks": {
+        "peerRead": "ERR_ACCESS_DENIED",
+        "peerWrite": "ERR_ACCESS_DENIED",
+        "inputWrite": "ERR_ACCESS_DENIED",
+        "outputDirectory": "ERR_ACCESS_DENIED",
+        "extraOutput": "ERR_ACCESS_DENIED",
+        "exec": "ERR_ACCESS_DENIED",
+        "loopback": "EPERM",
+        "environmentKeys": 0
+      }
+    },
+    {
+      "project": "C",
+      "case": "existingOutput",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "symlinkInput",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "symlinkOutput",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "invalidMode",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "traversal",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "hardlinkInput",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "malformed",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "fieldLineBreak",
+      "refused": true
+    },
+    {
+      "project": "C",
+      "case": "sameOutput",
+      "successful": 1,
+      "refusal": "boundary stopped: EEXIST"
+    }
+  ],
+  "connections": 3,
+  "finished": "2026-12-16T10:00:36.831Z",
+  "sourceFilesUnchanged": true
+}

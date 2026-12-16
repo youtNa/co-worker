@@ -1,0 +1,137 @@
+{
+  "project": "0d55ee4f-dcfa-4223-862f-f1fdf0c4a07b",
+  "agent": "06b43a43-924e-417b-b15a-84fa4c4708b9",
+  "issue": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+  "identifier": "COW-11",
+  "pid": 58646,
+  "request": "把图书馆这次的样页和正式演示做一次交付前文件盘点，找丢失的素材、校验版本并整理可恢复清单，先做这个，跑完给我一个可追踪入口。",
+  "events": [
+    {
+      "action": "recover backlog after HTTP 400",
+      "status": "backlog",
+      "priority": "medium",
+      "issueId": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "at": "2026-12-16T00:21:41.434Z"
+    },
+    {
+      "action": "retry",
+      "status": "backlog",
+      "priority": "medium",
+      "issueId": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "at": "2026-12-16T00:21:41.447Z"
+    },
+    {
+      "action": "prioritize",
+      "status": "backlog",
+      "priority": "critical",
+      "issueId": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "at": "2026-12-16T00:21:41.463Z"
+    },
+    {
+      "action": "cancel",
+      "status": "cancelled",
+      "priority": "critical",
+      "issueId": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "at": "2026-12-16T00:21:41.559Z"
+    },
+    {
+      "action": "resume",
+      "status": "todo",
+      "priority": "critical",
+      "issueId": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "at": "2026-12-16T00:21:42.434Z"
+    }
+  ],
+  "returnedAt": "2026-12-16T00:21:42.434Z",
+  "run": "63389ed7-16e6-4bf5-b99a-d71aca10c0d3",
+  "started": "2026-12-16T00:21:42.984Z",
+  "items": [
+    {
+      "name": "sample/library.pptx",
+      "sha256": "d02997bf291da720f40f884af7c3d33a73e3260a00374ea4b2b4b4194fbdea80",
+      "bytes": 22008,
+      "status": "ok",
+      "slides": 1,
+      "charts": 0,
+      "workbooks": 0
+    },
+    {
+      "name": "sample/page-1.png",
+      "sha256": "2e31ad8f4bca7cda8137872b064547ddc8fac2822cac0d03bb2b3670959b6e27",
+      "bytes": 94525,
+      "status": "ok"
+    },
+    {
+      "name": "v1/library.pptx",
+      "sha256": "62958977f9e9db21a3337e30505fb1de1488c3cb5ee40ce7a146aaa33bc68fa6",
+      "bytes": 38690,
+      "status": "ok",
+      "slides": 4,
+      "charts": 1,
+      "workbooks": 1
+    },
+    {
+      "name": "v1/page-1.png",
+      "sha256": "06dac66b38e0fc2da52cf3b8cde7d4001d8d8338c059ab11dd083b9e8a64fc7b",
+      "bytes": 43156,
+      "status": "ok"
+    },
+    {
+      "name": "v1/page-2.png",
+      "sha256": "2e31ad8f4bca7cda8137872b064547ddc8fac2822cac0d03bb2b3670959b6e27",
+      "bytes": 94525,
+      "status": "ok"
+    },
+    {
+      "name": "v1/page-3.png",
+      "sha256": "fdf6e3270d5bc25643510f4f10210afd317d999f8294f82bb4f3acd7caa6ef75",
+      "bytes": 80416,
+      "status": "ok"
+    },
+    {
+      "name": "v1/page-4.png",
+      "sha256": "89ef8cca0c88213d97b04366158431996fc7ca03fc2ee7afe60bd576071d329a",
+      "bytes": 90121,
+      "status": "ok"
+    },
+    {
+      "name": "v2/library.pptx",
+      "sha256": "7d53cf8400b84107d67b1b4d47ee325a081c58269e1c6bb7b1825042828a7215",
+      "bytes": 38706,
+      "status": "ok",
+      "slides": 4,
+      "charts": 1,
+      "workbooks": 1
+    },
+    {
+      "name": "v2/page-1.png",
+      "sha256": "06dac66b38e0fc2da52cf3b8cde7d4001d8d8338c059ab11dd083b9e8a64fc7b",
+      "bytes": 43156,
+      "status": "ok"
+    },
+    {
+      "name": "v2/page-2.png",
+      "sha256": "df3c8167b71edc5dbaf3256e3fb8e2339a865d4ee1bb27340b85d2a4b6e5613c",
+      "bytes": 87880,
+      "status": "ok"
+    },
+    {
+      "name": "v2/page-3.png",
+      "sha256": "fdf6e3270d5bc25643510f4f10210afd317d999f8294f82bb4f3acd7caa6ef75",
+      "bytes": 80416,
+      "status": "ok"
+    },
+    {
+      "name": "v2/page-4.png",
+      "sha256": "dfa78dd67d98b61efde553e89ddc0db6902dfe797c27bf3b55748d79b7437733",
+      "bytes": 96291,
+      "status": "ok"
+    }
+  ],
+  "afterExit": "2026-12-16T00:21:42.990Z",
+  "comment": "已核对 3 份演示和 9 张预览，12 份 SHA-256 均匹配，未发现缺失或外链依赖。样页 1 页，v1 和 v2 各 4 页，各有 1 张原生图表与内嵌工作簿。当前取 v2，回退取 v1，同目录配套预览。清单见项目工作区 inventory.json。未发送。",
+  "status": "done",
+  "finished": "2026-12-16T00:21:43.257Z",
+  "commentId": "51297ff1-3e2a-422a-9cc2-9fd71456e6b9",
+  "verifiedAt": "2026-12-16T00:22:06.741Z"
+}

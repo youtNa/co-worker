@@ -1,0 +1,4 @@
+SHA-256 35af07cf77fcc1fb1da5fd48e27857aaa04d0d22d312190c3722273f8605caa1
+{"id":"feedback","attempt":4,"exits":[2,3,4,5],"commits":[[0,false],[1,false],[0,false],[0,false]],"bodies":["initial","remove quote","initial","initial"],"state":"blocked","known":14,"tokens":14,"reason":"rounds","services":[58986]}
+{"id":"exact","attempt":1,"exits":[10],"commits":[[0,true]],"bodies":["initial"],"state":"blocked","known":10,"tokens":10,"reason":"budget","services":[58993]}
+{"id":"conflict","attempt":1,"exits":[7],"commits":[],"bodies":[],"state":"blocked","known":0,"tokens":null,"reason":"conflict","services":[58995,58997],"prepared":7}

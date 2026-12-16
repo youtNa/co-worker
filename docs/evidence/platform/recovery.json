@@ -1,0 +1,806 @@
+{
+  "time": 1797397607329,
+  "rows": [
+    {
+      "issue": "COW-11",
+      "id": "f80d00a8-d754-4d92-92f1-4eb6739b608a",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T00:21:43.231Z",
+      "agent": "06b43a43-924e-417b-b15a-84fa4c4708b9",
+      "byAgent": [
+        [
+          "63389ed7-16e6-4bf5-b99a-d71aca10c0d3",
+          "succeeded",
+          "2026-12-16T00:21:43.281Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-4",
+      "id": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T05:03:06.698Z",
+      "agent": "f0bcd7a1-f4b4-4cfc-a4d7-2f4edd913361",
+      "byAgent": [
+        [
+          "a843670d-9c35-4cb3-ac3a-193ee986078f",
+          "succeeded",
+          "2026-12-16T05:03:06.597Z"
+        ],
+        [
+          "362ac723-9493-4a16-be0e-af14d62b7129",
+          "failed",
+          "2026-12-16T04:56:32.087Z"
+        ],
+        [
+          "62ed90f1-ad2c-45e0-872b-56ec083223ea",
+          "failed",
+          "2026-12-16T04:55:42.491Z"
+        ],
+        [
+          "1d1b1281-d8a8-40f0-b7b3-3f3d4d057e83",
+          "failed",
+          "2026-12-16T04:44:25.195Z"
+        ],
+        [
+          "848bc204-343a-4ee1-8d9e-d2504b92247e",
+          "failed",
+          "2026-12-16T04:43:20.620Z"
+        ],
+        [
+          "6668162b-486d-4583-a00c-b8c5d6d7b085",
+          "failed",
+          "2026-12-16T03:50:43.377Z"
+        ],
+        [
+          "a706cc15-09b6-439a-a98e-a165dd1e9978",
+          "failed",
+          "2026-12-16T03:49:38.611Z"
+        ],
+        [
+          "52824131-2325-4380-bf78-578554de2139",
+          "failed",
+          "2026-12-16T03:48:35.082Z"
+        ],
+        [
+          "b30130a4-e15d-4ae9-8d27-07cd8045839d",
+          "failed",
+          "2026-12-16T03:48:20.149Z"
+        ],
+        [
+          "f795fb9d-0f62-4e49-a79d-5a8c8aa77bbc",
+          "failed",
+          "2026-12-16T03:32:00.566Z"
+        ],
+        [
+          "2d22b066-2671-491f-80d5-c901e6259459",
+          "failed",
+          "2026-12-16T03:31:45.751Z"
+        ],
+        [
+          "b5862c1a-d931-4c03-8cf9-816db8ed0fdc",
+          "failed",
+          "2026-12-16T02:44:49.631Z"
+        ],
+        [
+          "394c8e34-d7d3-4d63-bd8e-44747cb9ca76",
+          "failed",
+          "2026-12-16T02:36:49.945Z"
+        ],
+        [
+          "eb3fab32-a84b-46fb-a560-de4ff3613c67",
+          "failed",
+          "2026-12-16T02:36:34.794Z"
+        ],
+        [
+          "684839f4-a821-4959-a306-eb381d8dd97e",
+          "failed",
+          "2026-12-16T02:36:19.896Z"
+        ],
+        [
+          "7b893ad0-0db7-446c-b9a6-c9c20dca4f5b",
+          "failed",
+          "2026-12-16T02:35:50.849Z"
+        ],
+        [
+          "0c334bab-faf5-4237-8915-f51ca3085559",
+          "failed",
+          "2026-12-16T02:25:15.408Z"
+        ],
+        [
+          "9e786225-c600-49be-8f5f-4bfddbbc1bca",
+          "failed",
+          "2026-12-16T02:00:20.418Z"
+        ],
+        [
+          "0de06660-3260-4047-99b7-50f5189c2b44",
+          "failed",
+          "2026-12-16T01:28:15.758Z"
+        ],
+        [
+          "5e6bde76-37af-4cda-a86d-fd13acadb8e1",
+          "failed",
+          "2026-12-16T00:15:21.208Z"
+        ],
+        [
+          "329fc528-09b4-4f19-bbd5-c90acbf29926",
+          "failed",
+          "2026-12-16T00:14:51.172Z"
+        ],
+        [
+          "2e334ca9-c71e-4720-ba2b-edfd5313885c",
+          "failed",
+          "2026-12-16T00:14:36.083Z"
+        ],
+        [
+          "ee5e7c62-03c7-4e20-b6e6-27f7f6c84e6a",
+          "failed",
+          "2026-12-16T00:14:21.091Z"
+        ],
+        [
+          "c0b93285-0c57-41b4-8fd7-17335b9d0c6f",
+          "failed",
+          "2026-12-16T00:13:51.186Z"
+        ],
+        [
+          "8d005b23-7b79-4d8e-ae8e-07bc33b35cff",
+          "failed",
+          "2026-12-16T00:13:21.173Z"
+        ],
+        [
+          "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+          "failed",
+          "2026-12-16T00:12:50.543Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-3",
+      "id": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T05:03:06.661Z",
+      "agent": "1f4a2d81-8323-49d8-9776-6053ba0b3269",
+      "byAgent": [
+        [
+          "ac656465-27e6-41d2-a773-c40318a433cb",
+          "succeeded",
+          "2026-12-16T05:03:06.549Z"
+        ],
+        [
+          "d73fd531-35c8-46cc-b8a6-e72ad82c19b1",
+          "failed",
+          "2026-12-16T04:56:32.196Z"
+        ],
+        [
+          "5a6b772d-9960-4cce-befd-5ebd813d85ce",
+          "failed",
+          "2026-12-16T04:55:42.377Z"
+        ],
+        [
+          "83f99245-b944-4ab1-9a18-b2b778c3f5b9",
+          "failed",
+          "2026-12-16T04:44:25.268Z"
+        ],
+        [
+          "fd217101-bfa2-4c82-861b-10828b089c6c",
+          "failed",
+          "2026-12-16T04:43:20.580Z"
+        ],
+        [
+          "353e9f85-a809-4849-9422-2da6dce67a9b",
+          "failed",
+          "2026-12-16T03:50:43.444Z"
+        ],
+        [
+          "5aca58a2-3fd3-497c-9307-fc12775d6de8",
+          "failed",
+          "2026-12-16T03:49:38.542Z"
+        ],
+        [
+          "0aa5922e-47aa-452f-be5b-897433e95997",
+          "failed",
+          "2026-12-16T03:48:35.186Z"
+        ],
+        [
+          "014693dd-28bb-493c-9dfe-180825643fe8",
+          "failed",
+          "2026-12-16T03:48:20.108Z"
+        ],
+        [
+          "611a3d26-3f7d-4c99-abde-0ab159003bbf",
+          "failed",
+          "2026-12-16T03:32:00.666Z"
+        ],
+        [
+          "69f4a6bc-66cd-49f3-a0d4-86943c4a3e23",
+          "failed",
+          "2026-12-16T03:31:45.714Z"
+        ],
+        [
+          "763f9ffe-375f-4911-b5ba-8810bc19cc11",
+          "failed",
+          "2026-12-16T02:44:49.678Z"
+        ],
+        [
+          "8c685fad-914f-4862-9eec-e3fddc7bd20a",
+          "failed",
+          "2026-12-16T02:36:49.815Z"
+        ],
+        [
+          "eff6e633-a43f-4bf5-9080-685b96134eb5",
+          "failed",
+          "2026-12-16T02:36:34.933Z"
+        ],
+        [
+          "e5e476d8-dc1a-435f-83a3-0d4169187677",
+          "failed",
+          "2026-12-16T02:36:19.772Z"
+        ],
+        [
+          "0fbcf610-8e30-4566-a920-eb313518faff",
+          "failed",
+          "2026-12-16T02:35:51.089Z"
+        ],
+        [
+          "f1b46a1b-539c-4eb7-aa30-c2794ec31dff",
+          "failed",
+          "2026-12-16T02:25:15.361Z"
+        ],
+        [
+          "433a13b4-4f87-4194-b4df-a6063bd9f3a2",
+          "failed",
+          "2026-12-16T02:00:20.474Z"
+        ],
+        [
+          "1fa397cc-3346-4c69-8c13-e3925c612bba",
+          "failed",
+          "2026-12-16T01:28:15.722Z"
+        ],
+        [
+          "9659c47d-184c-4c96-b015-52d2b667dccd",
+          "failed",
+          "2026-12-16T00:15:51.157Z"
+        ],
+        [
+          "5dbf5fed-54fd-4084-b996-fd7bec5164f6",
+          "failed",
+          "2026-12-16T00:15:21.133Z"
+        ],
+        [
+          "78fcd8ff-a192-491a-aca4-00697db9cbf2",
+          "failed",
+          "2026-12-16T00:14:51.212Z"
+        ],
+        [
+          "96a84d1f-fe09-40ee-ace7-c764ebc36af3",
+          "failed",
+          "2026-12-16T00:14:21.140Z"
+        ],
+        [
+          "f3dcbf87-dc73-434d-8756-8b551dc2ce9d",
+          "failed",
+          "2026-12-16T00:13:51.143Z"
+        ],
+        [
+          "530fc0b7-4f4f-4b2a-8f90-724c57eb21fb",
+          "failed",
+          "2026-12-16T00:13:21.263Z"
+        ],
+        [
+          "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+          "failed",
+          "2026-12-16T00:12:50.541Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-12",
+      "id": "21bf8a34-8869-4463-b979-256a9bbbb80f",
+      "status": "done",
+      "owner": null,
+      "updated": "2026-12-16T00:26:46.416Z",
+      "agent": "43020816-24c9-401f-b088-0adcefaf9cbf",
+      "byAgent": [
+        [
+          "e50327e2-0f57-4d30-a234-c125ccecb76b",
+          "succeeded",
+          "2026-12-16T00:26:46.469Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-9",
+      "id": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:26:15.861Z",
+      "agent": null,
+      "byAgent": []
+    },
+    {
+      "issue": "COW-10",
+      "id": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:26:07.801Z",
+      "agent": null,
+      "byAgent": []
+    },
+    {
+      "issue": "COW-8",
+      "id": "ebcd8169-fe46-453e-a84e-62e8a6f6613e",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T00:17:47.278Z",
+      "agent": "7d3494a4-4674-4028-81bc-775e30594169",
+      "byAgent": [
+        [
+          "aec6629f-cd83-42ef-bc43-d96fcd280791",
+          "succeeded",
+          "2026-12-16T00:17:47.178Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-7",
+      "id": "08e4edf4-6c39-4b6d-95b4-bc2623411944",
+      "status": "blocked",
+      "owner": null,
+      "updated": "2026-12-16T00:17:47.243Z",
+      "agent": "b68811fe-c838-4c33-b7bd-f2a3e804e3e8",
+      "byAgent": [
+        [
+          "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+          "succeeded",
+          "2026-12-16T00:17:47.181Z"
+        ]
+      ]
+    },
+    {
+      "issue": "COW-5",
+      "id": "3aab2582-0c69-4edc-8555-e8cc595087b4",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:16:56.548Z",
+      "agent": null,
+      "byAgent": []
+    },
+    {
+      "issue": "COW-6",
+      "id": "39857b7d-f2f7-4796-aeca-f08c19b65cc4",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:16:56.505Z",
+      "agent": null,
+      "byAgent": []
+    },
+    {
+      "issue": "COW-2",
+      "id": "61a9869b-c9d2-429e-a9c9-86b47252c8c5",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:09:23.070Z",
+      "agent": null,
+      "byAgent": []
+    },
+    {
+      "issue": "COW-1",
+      "id": "d3e9e4df-d01f-481c-a829-edb4946cb6d1",
+      "status": "in_review",
+      "owner": "local-board",
+      "updated": "2026-12-16T00:09:16.805Z",
+      "agent": null,
+      "byAgent": []
+    }
+  ],
+  "confirmedAt": 1797397623251,
+  "retryEvents": [
+    {
+      "clock": "08:13:05",
+      "runId": "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:13:05",
+      "runId": "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:13:36",
+      "runId": "8d005b23-7b79-4d8e-ae8e-07bc33b35cff",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:13:36",
+      "runId": "530fc0b7-4f4f-4b2a-8f90-724c57eb21fb",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:14:06",
+      "runId": "f3dcbf87-dc73-434d-8756-8b551dc2ce9d",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:14:06",
+      "runId": "c0b93285-0c57-41b4-8fd7-17335b9d0c6f",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:14:21",
+      "runId": "ee5e7c62-03c7-4e20-b6e6-27f7f6c84e6a",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:14:36",
+      "runId": "2e334ca9-c71e-4720-ba2b-edfd5313885c",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:14:36",
+      "runId": "96a84d1f-fe09-40ee-ace7-c764ebc36af3",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:15:06",
+      "runId": "329fc528-09b4-4f19-bbd5-c90acbf29926",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:15:06",
+      "runId": "78fcd8ff-a192-491a-aca4-00697db9cbf2",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "08:15:36",
+      "runId": "5dbf5fed-54fd-4084-b996-fd7bec5164f6",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "09:28:15",
+      "runId": "9659c47d-184c-4c96-b015-52d2b667dccd",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "09:28:15",
+      "runId": "5e6bde76-37af-4cda-a86d-fd13acadb8e1",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "09:44:48",
+      "runId": "1fa397cc-3346-4c69-8c13-e3925c612bba",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "09:44:48",
+      "runId": "0de06660-3260-4047-99b7-50f5189c2b44",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:17:57",
+      "runId": "433a13b4-4f87-4194-b4df-a6063bd9f3a2",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:17:57",
+      "runId": "9e786225-c600-49be-8f5f-4bfddbbc1bca",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:25:30",
+      "runId": "f1b46a1b-539c-4eb7-aa30-c2794ec31dff",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:25:30",
+      "runId": "0c334bab-faf5-4237-8915-f51ca3085559",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:05",
+      "runId": "0fbcf610-8e30-4566-a920-eb313518faff",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:05",
+      "runId": "7b893ad0-0db7-446c-b9a6-c9c20dca4f5b",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:20",
+      "runId": "e5e476d8-dc1a-435f-83a3-0d4169187677",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:20",
+      "runId": "684839f4-a821-4959-a306-eb381d8dd97e",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:35",
+      "runId": "eff6e633-a43f-4bf5-9080-685b96134eb5",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:36:35",
+      "runId": "eb3fab32-a84b-46fb-a560-de4ff3613c67",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:44:48",
+      "runId": "8c685fad-914f-4862-9eec-e3fddc7bd20a",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "10:44:48",
+      "runId": "394c8e34-d7d3-4d63-bd8e-44747cb9ca76",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:31:45",
+      "runId": "763f9ffe-375f-4911-b5ba-8810bc19cc11",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:31:45",
+      "runId": "b5862c1a-d931-4c03-8cf9-816db8ed0fdc",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:32:00",
+      "runId": "69f4a6bc-66cd-49f3-a0d4-86943c4a3e23",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:32:00",
+      "runId": "2d22b066-2671-491f-80d5-c901e6259459",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:48:19",
+      "runId": "611a3d26-3f7d-4c99-abde-0ab159003bbf",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:48:19",
+      "runId": "f795fb9d-0f62-4e49-a79d-5a8c8aa77bbc",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:48:34",
+      "runId": "014693dd-28bb-493c-9dfe-180825643fe8",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:48:34",
+      "runId": "b30130a4-e15d-4ae9-8d27-07cd8045839d",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:49:05",
+      "runId": "0aa5922e-47aa-452f-be5b-897433e95997",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:49:05",
+      "runId": "52824131-2325-4380-bf78-578554de2139",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:50:10",
+      "runId": "5aca58a2-3fd3-497c-9307-fc12775d6de8",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "11:50:10",
+      "runId": "a706cc15-09b6-439a-a98e-a165dd1e9978",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:43:19",
+      "runId": "353e9f85-a809-4849-9422-2da6dce67a9b",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:43:20",
+      "runId": "6668162b-486d-4583-a00c-b8c5d6d7b085",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:43:52",
+      "runId": "fd217101-bfa2-4c82-861b-10828b089c6c",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:43:52",
+      "runId": "848bc204-343a-4ee1-8d9e-d2504b92247e",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:55:41",
+      "runId": "83f99245-b944-4ab1-9a18-b2b778c3f5b9",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:55:41",
+      "runId": "1d1b1281-d8a8-40f0-b7b3-3f3d4d057e83",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:56:14",
+      "runId": "5a6b772d-9960-4cce-befd-5ebd813d85ce",
+      "issueId": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    },
+    {
+      "clock": "12:56:14",
+      "runId": "62ed90f1-ad2c-45e0-872b-56ec083223ea",
+      "issueId": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+      "failureCode": "adapter_failed",
+      "trigger": "recovery_refused",
+      "delivery": "recorded"
+    }
+  ],
+  "localRequests": [
+    "[GIN] 2026/12/16 - 08:12:50 | 200 |    1m10s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:12:50 | 200 |    1m10s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:16:56 | 200 |    7.63s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:16:56 | 200 |     7.6s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:17:46 | 200 |   11.23s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:17:46 | 200 |   11.17s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:19:40 | 200 |   25.19s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:19:48 | 200 |   32.96s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:26:07 | 200 |    42.7s |       127.0.0.1 | POST     \"/api/generate\"",
+    "[GIN] 2026/12/16 - 08:26:15 | 200 |   50.76s |       127.0.0.1 | POST     \"/api/generate\""
+  ],
+  "modelFiles": {
+    "weekly-v2.md": "aba71c712ca38901890568848b64b2b7c0a458d03919ec928053cc89cc4a8f28",
+    "case.md": "67abf27b7d3b7dfec826a71cff66f5c78ba94ff55d5ac43a1cec511029c91ef7",
+    "weekly-v3.md": "74992ec2fd6b2ada511b82a26b23521616d77d58beee22136b496b49b2218430",
+    "case-v2.md": "c1d0fe5e0dfc462746c97f703d53ced3e1247ed9b9bebadca0633804eae286fc",
+    "weekly.md": "1f1babadc5843a662301a19b13e13fa819ba6312d2b1f0fa6a736c35b93a05ff",
+    "case-v3.md": "1913089589b52e5146d325a050ae44aae596f94e37d549739e10940a2e196d9e"
+  }
+}

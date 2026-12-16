@@ -1,0 +1,81 @@
+{
+  "checkedUTC": "2026-12-16T00:14:05.357415+00:00",
+  "sha256": {
+    "delivery/v1/case-sources.md": "728be211a7622b8b9a51aa29680c53e627c0701af747e77b25d567b4384ccc34",
+    "delivery/v1/case.md": "ac64d74ad86c0dad0aaca7c11e38aa94ccd96482564598029fe2964cb017595a",
+    "delivery/v1/library.pptx": "62958977f9e9db21a3337e30505fb1de1488c3cb5ee40ce7a146aaa33bc68fa6",
+    "delivery/v1/page-1.png": "06dac66b38e0fc2da52cf3b8cde7d4001d8d8338c059ab11dd083b9e8a64fc7b",
+    "delivery/v1/page-2.png": "2e31ad8f4bca7cda8137872b064547ddc8fac2822cac0d03bb2b3670959b6e27",
+    "delivery/v1/page-3.png": "fdf6e3270d5bc25643510f4f10210afd317d999f8294f82bb4f3acd7caa6ef75",
+    "delivery/v1/page-4.png": "89ef8cca0c88213d97b04366158431996fc7ca03fc2ee7afe60bd576071d329a",
+    "delivery/v1/weekly-open.md": "1acca2c2ff470036a45c4cd2f9b9ff0ca58db54c35b72b7b4e6fc502a567eeea",
+    "delivery/v1/weekly-sources.md": "246939025efaa4fbd6b032eded3186180ce28c85564fe50613f10b5bab63b80f",
+    "delivery/v1/weekly.md": "86acc18399f37144ae792139ebf81596292a6d46a2fe604eca9c057d9807264a",
+    "inputs/case.md": "cc0f07283916e0e9fa24dad0a150700c2a2a36f48f8d7365768329aa24f37c0a",
+    "inputs/weekly.md": "79f44996bad4998d27e28aefaaae5c9ce08eb520ec25c156ba83da04b903c924",
+    "platform/blind/linden.md": "378009bc29a0a1eb2cbb3ee8622a2f637f0e0686fab1f69157bb94d5d241ccc9",
+    "platform/blind/lotus.md": "4cf0477906f53947d4ce435fe2c9d1e165dece6aeb8ef0f445575e36918b2a0e",
+    "platform/blind/orchid.md": "16cd66aab64c5889dac978ca2abd5bbf04913fc182ab8bce5e42f6e173603524"
+  },
+  "weekly": {
+    "unique": 90,
+    "processed": 90,
+    "selfServicePct": 96.7
+  },
+  "case": {
+    "before": 0.25,
+    "after": 0.15,
+    "decreasePoints": 10.0,
+    "relativeDecrease": 0.4
+  },
+  "slides": [
+    {
+      "page": 1,
+      "nativeTextRuns": 2,
+      "nativeCharts": 0,
+      "pictures": 0
+    },
+    {
+      "page": 2,
+      "nativeTextRuns": 7,
+      "nativeCharts": 0,
+      "pictures": 0
+    },
+    {
+      "page": 3,
+      "nativeTextRuns": 3,
+      "nativeCharts": 1,
+      "pictures": 0
+    },
+    {
+      "page": 4,
+      "nativeTextRuns": 7,
+      "nativeCharts": 0,
+      "pictures": 0
+    }
+  ],
+  "chart": {
+    "ranges": [
+      "'Chart Data'!$B$1",
+      "'Chart Data'!$A$2:$A$3",
+      "'Chart Data'!$B$2:$B$3"
+    ],
+    "cache": [
+      "人工补录率",
+      "试点前一周（240 册）",
+      "试点周（300 册）",
+      "0.25",
+      "0.15"
+    ],
+    "sheet": {
+      "A1": "统计周与跨馆归还总量",
+      "B1": "人工补录率",
+      "A2": "试点前一周（240 册）",
+      "B2": "0.25",
+      "A3": "试点周（300 册）",
+      "B3": "0.15",
+      "A5": "Source: 两馆签字汇总表 K2。按每册首次登记计算人工补录率。"
+    }
+  },
+  "restrictedTermMatches": 0
+}

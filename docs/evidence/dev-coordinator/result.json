@@ -1,0 +1,379 @@
+{
+  "start": "2026-12-16T10:00:19.358Z",
+  "node": "v24.16.0",
+  "hashes": {
+    "index.mjs": "9dc05b743ccc5f69006199e7965d13813a6c5ddec60c39906109b41996880856",
+    "verify.mjs": "3afdb0cd67bf7ea802faa8f64cf053aa715f905320b52638a2995525ff970589",
+    "../intake-adapter.mjs": "190b9d7fb4736f2bcdf0fb3dbf58e6b25b2012191331dbaa61ccf05d2b2ea08e",
+    "../policies.mjs": "888c0798aa285d7e0fd83540a267fac5ce202858e1ca4b60d7f90ffeac494493"
+  },
+  "checks": [
+    "unknown source, history, ambiguity, missing scope and mixed commands rejected",
+    "three projects, scoped requests, semantic duplicate, conflicting retry",
+    "reopen, duplicate retry and scoped view",
+    "deduplication by task, consolidated evidence, independent branches",
+    "cross-project question ID, partial invalid reply, rollback",
+    "partial reply only unblocks its own branches, stale retry rejected",
+    "explicit hold does not authorize dependent work or prompt again",
+    "new artifact invalidates old decisions, mismatched options rejected",
+    "controls, idempotency, stale/wrong project, no resume after cancellation",
+    "four scoped reads, unchanged database and caller snapshot, stale work and missing output",
+    "missing usage, clock skew, verified output",
+    "two competing submitters, exactly one new claim"
+  ],
+  "controls": [
+    "history",
+    "stale",
+    "missing-output",
+    "partial"
+  ],
+  "firstBatch": {
+    "weekly": {
+      "version": 1,
+      "revision": 0,
+      "questions": [
+        {
+          "id": "4fb7f504d157f06b4a57e1ae9a8dc24a3d2e6c3f3a4229735d0c99389a8788c2",
+          "project": "orchard",
+          "key": "窗口",
+          "branches": [
+            "排期",
+            "摘要"
+          ],
+          "evidence": [
+            "W2",
+            "W6"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "未经确认不写入终稿"
+          ],
+          "options": [
+            "暂缓",
+            "采纳"
+          ],
+          "holdOptions": []
+        },
+        {
+          "id": "36b668c0091272bf45b13899a037551d1d73d92f2f7659704347e32d61fcaf30",
+          "project": "orchard",
+          "key": "金额",
+          "branches": [
+            "费用",
+            "摘要"
+          ],
+          "evidence": [
+            "W9"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "未经确认不写入终稿"
+          ],
+          "options": [
+            "暂缓",
+            "采纳"
+          ],
+          "holdOptions": []
+        }
+      ],
+      "onHold": [],
+      "answers": {},
+      "ready": [
+        "正文"
+      ],
+      "waiting": [
+        "排期",
+        "摘要",
+        "费用"
+      ],
+      "state": "active"
+    },
+    "case": {
+      "version": 1,
+      "revision": 0,
+      "questions": [
+        {
+          "id": "9001cbd6d9ae47a4b6a5bc087169004ee8372aa3f3038b016619c086558a1697",
+          "project": "library",
+          "key": "窗口",
+          "branches": [
+            "批量制作"
+          ],
+          "evidence": [
+            "K4"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "未经确认不写入终稿"
+          ],
+          "options": [
+            "暂缓",
+            "采纳"
+          ],
+          "holdOptions": [
+            "暂缓"
+          ]
+        }
+      ],
+      "onHold": [],
+      "answers": {},
+      "ready": [
+        "提纲",
+        "样页"
+      ],
+      "waiting": [
+        "批量制作"
+      ],
+      "state": "active"
+    },
+    "research": {
+      "version": 1,
+      "revision": 0,
+      "questions": [],
+      "onHold": [],
+      "answers": {},
+      "ready": [
+        "核对依赖"
+      ],
+      "waiting": [],
+      "state": "active"
+    }
+  },
+  "partial": {
+    "version": 1,
+    "revision": 1,
+    "questions": [
+      {
+        "id": "36b668c0091272bf45b13899a037551d1d73d92f2f7659704347e32d61fcaf30",
+        "project": "orchard",
+        "key": "金额",
+        "branches": [
+          "费用",
+          "摘要"
+        ],
+        "evidence": [
+          "W9"
+        ],
+        "suggestions": [
+          "暂缓"
+        ],
+        "impact": [
+          "未经确认不写入终稿"
+        ],
+        "options": [
+          "暂缓",
+          "采纳"
+        ],
+        "holdOptions": []
+      }
+    ],
+    "onHold": [],
+    "answers": {
+      "4fb7f504d157f06b4a57e1ae9a8dc24a3d2e6c3f3a4229735d0c99389a8788c2": "采纳"
+    },
+    "ready": [
+      "正文",
+      "排期"
+    ],
+    "waiting": [
+      "摘要",
+      "费用"
+    ],
+    "state": "active"
+  },
+  "held": {
+    "version": 1,
+    "revision": 1,
+    "questions": [],
+    "onHold": [
+      {
+        "id": "9001cbd6d9ae47a4b6a5bc087169004ee8372aa3f3038b016619c086558a1697",
+        "project": "library",
+        "key": "窗口",
+        "branches": [
+          "批量制作"
+        ],
+        "evidence": [
+          "K4"
+        ],
+        "suggestions": [
+          "暂缓"
+        ],
+        "impact": [
+          "未经确认不写入终稿"
+        ],
+        "options": [
+          "暂缓",
+          "采纳"
+        ],
+        "holdOptions": [
+          "暂缓"
+        ]
+      }
+    ],
+    "answers": {
+      "9001cbd6d9ae47a4b6a5bc087169004ee8372aa3f3038b016619c086558a1697": "暂缓"
+    },
+    "ready": [
+      "提纲",
+      "样页"
+    ],
+    "waiting": [
+      "批量制作"
+    ],
+    "state": "active"
+  },
+  "commands": [
+    {
+      "instruction": "优先级调为紧急",
+      "state": "active",
+      "attempt": 1,
+      "revision": 4
+    },
+    {
+      "instruction": "优先级调为高",
+      "state": "active",
+      "attempt": 1,
+      "revision": 5
+    },
+    {
+      "instruction": "优先级调为普通",
+      "state": "active",
+      "attempt": 1,
+      "revision": 6
+    },
+    {
+      "instruction": "优先级调为低",
+      "state": "active",
+      "attempt": 1,
+      "revision": 7
+    },
+    {
+      "instruction": "暂停任务",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 8
+    },
+    {
+      "instruction": "周报模板改为风险优先",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 9
+    },
+    {
+      "instruction": "别再展示成本数据",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 10
+    },
+    {
+      "instruction": "每周四上午9点整理周报（上海时间）",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 11
+    },
+    {
+      "instruction": "停用周报周期",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 12
+    },
+    {
+      "instruction": "继续任务",
+      "state": "active",
+      "attempt": 1,
+      "revision": 13
+    },
+    {
+      "instruction": "暂停任务",
+      "state": "paused",
+      "attempt": 1,
+      "revision": 14
+    },
+    {
+      "instruction": "重跑任务",
+      "state": "active",
+      "attempt": 2,
+      "revision": 15
+    },
+    {
+      "instruction": "取消任务",
+      "state": "cancelled",
+      "attempt": 2,
+      "revision": 16
+    }
+  ],
+  "reads": {
+    "sha256Before": "3fcadc45a1445a978acf0a2ff0b1c889a9b1b845f752e103f8ea4545988a53be",
+    "sha256After": "3fcadc45a1445a978acf0a2ff0b1c889a9b1b845f752e103f8ea4545988a53be",
+    "report": [
+      {
+        "project": "orchard",
+        "issue": "TEST-1",
+        "reportedStatus": "running",
+        "status": "unknown",
+        "updatedAt": "2026-12-16T10:00:18.893Z",
+        "lastEventAt": "2026-12-16T09:50:19.393Z",
+        "runId": "run-0",
+        "artifact": null,
+        "evidence": "events#0",
+        "usage": {
+          "input": 70,
+          "output": 30
+        },
+        "alerts": [
+          "stale"
+        ],
+        "pending": null,
+        "next": null,
+        "blockedBy": null
+      },
+      {
+        "project": "library",
+        "issue": "TEST-2",
+        "reportedStatus": "in_review",
+        "status": "in_review",
+        "updatedAt": "2026-12-16T10:00:18.893Z",
+        "lastEventAt": "2026-12-16T10:00:18.893Z",
+        "runId": "run-1",
+        "artifact": null,
+        "evidence": "events#1",
+        "usage": null,
+        "alerts": [],
+        "pending": "等待样页审批",
+        "next": null,
+        "blockedBy": null
+      },
+      {
+        "project": "lab",
+        "issue": "TEST-3",
+        "reportedStatus": "done",
+        "status": "unknown",
+        "updatedAt": "2026-12-16T10:00:18.893Z",
+        "lastEventAt": "2026-12-16T10:00:18.893Z",
+        "runId": "run-2",
+        "artifact": null,
+        "evidence": "events#2",
+        "usage": null,
+        "alerts": [
+          "unverified-output"
+        ],
+        "pending": null,
+        "next": null,
+        "blockedBy": null
+      }
+    ]
+  },
+  "totals": {
+    "tasks": 4,
+    "commands": 17,
+    "events": 24
+  },
+  "end": "2026-12-16T10:00:19.439Z"
+}

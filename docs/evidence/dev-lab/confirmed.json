@@ -1,0 +1,2038 @@
+{
+  "auth": {
+    "anonymous": 403,
+    "mode": "authenticated",
+    "version": "2026.1207.0"
+  },
+  "gate": {
+    "submitter": {
+      "pid": 75076,
+      "at": "2026-12-16T10:03:26.800Z"
+    },
+    "batch": {
+      "version": 1,
+      "revision": 0,
+      "questions": [
+        {
+          "id": "3767df01f90aeaf2ccdd637c86fe822485c055f690f8cb756aa84c832780bb10",
+          "project": "A",
+          "key": "date",
+          "branches": [
+            "draft",
+            "scope"
+          ],
+          "evidence": [
+            "A1",
+            "A2"
+          ],
+          "suggestions": [
+            "仅写已试用范围"
+          ],
+          "impact": [
+            "避免把准备写成完成",
+            "先写范围"
+          ],
+          "options": [
+            "只写一层",
+            "等待"
+          ],
+          "holdOptions": []
+        },
+        {
+          "id": "2e580b23a53a197e977a25255341ecf7658fa3fc7eb8acb5e9da2bb3256c6184",
+          "project": "A",
+          "key": "external",
+          "branches": [
+            "publish"
+          ],
+          "evidence": [
+            "授权未提供"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "不能发布"
+          ],
+          "options": [
+            "暂缓",
+            "交人工复核"
+          ],
+          "holdOptions": [
+            "暂缓"
+          ]
+        }
+      ],
+      "onHold": [],
+      "answers": {},
+      "ready": [],
+      "waiting": [
+        "draft",
+        "scope",
+        "publish"
+      ],
+      "state": "active"
+    },
+    "planB": {
+      "version": 1,
+      "revision": 0,
+      "questions": [
+        {
+          "id": "61a11722108ea931b87c4d6f007562d2536130aca1dd4b8be126ff3239b4863c",
+          "project": "B",
+          "key": "external",
+          "branches": [
+            "publish"
+          ],
+          "evidence": [
+            "授权未提供"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "不能发布"
+          ],
+          "options": [
+            "暂缓",
+            "交人工复核"
+          ],
+          "holdOptions": [
+            "暂缓"
+          ]
+        }
+      ],
+      "onHold": [],
+      "answers": {},
+      "ready": [
+        "draft"
+      ],
+      "waiting": [
+        "publish"
+      ],
+      "state": "active"
+    },
+    "paused": "paused",
+    "resumed": "active",
+    "partial": {
+      "version": 1,
+      "revision": 3,
+      "questions": [
+        {
+          "id": "2e580b23a53a197e977a25255341ecf7658fa3fc7eb8acb5e9da2bb3256c6184",
+          "project": "A",
+          "key": "external",
+          "branches": [
+            "publish"
+          ],
+          "evidence": [
+            "授权未提供"
+          ],
+          "suggestions": [
+            "暂缓"
+          ],
+          "impact": [
+            "不能发布"
+          ],
+          "options": [
+            "暂缓",
+            "交人工复核"
+          ],
+          "holdOptions": [
+            "暂缓"
+          ]
+        }
+      ],
+      "onHold": [],
+      "answers": {
+        "3767df01f90aeaf2ccdd637c86fe822485c055f690f8cb756aa84c832780bb10": "只写一层"
+      },
+      "ready": [
+        "draft",
+        "scope"
+      ],
+      "waiting": [
+        "publish"
+      ],
+      "state": "active"
+    },
+    "before": {
+      "start": "2026-12-16T10:03:27.974Z",
+      "end": "2026-12-16T10:03:28.052Z",
+      "question": "各项目怎么样了？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "project": "A",
+          "issue": "COW-1",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.364Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "artifact": null,
+          "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "B",
+          "issue": "COW-2",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.351Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+          "artifact": null,
+          "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "C",
+          "issue": "COW-3",
+          "reportedStatus": "done",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        }
+      ]
+    },
+    "during": {
+      "start": "2026-12-16T10:03:28.052Z",
+      "end": "2026-12-16T10:03:28.134Z",
+      "question": "谁在等我？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": []
+    }
+  },
+  "progress": [
+    {
+      "start": "2026-12-16T10:03:28.147Z",
+      "end": "2026-12-16T10:03:28.217Z",
+      "question": "各项目怎么样了？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "project": "A",
+          "issue": "COW-1",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.364Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "artifact": null,
+          "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "B",
+          "issue": "COW-2",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.351Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+          "artifact": null,
+          "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "C",
+          "issue": "COW-3",
+          "reportedStatus": "done",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        }
+      ]
+    },
+    {
+      "start": "2026-12-16T10:03:28.319Z",
+      "end": "2026-12-16T10:03:28.388Z",
+      "question": "各项目怎么样了？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "project": "A",
+          "issue": "COW-1",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.364Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "artifact": null,
+          "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "B",
+          "issue": "COW-2",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.351Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+          "artifact": null,
+          "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "C",
+          "issue": "COW-3",
+          "reportedStatus": "done",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        }
+      ]
+    },
+    {
+      "start": "2026-12-16T10:03:28.489Z",
+      "end": "2026-12-16T10:03:28.553Z",
+      "question": "各项目怎么样了？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "project": "A",
+          "issue": "COW-1",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.364Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "artifact": null,
+          "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "B",
+          "issue": "COW-2",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.351Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+          "artifact": null,
+          "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "C",
+          "issue": "COW-3",
+          "reportedStatus": "done",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        }
+      ]
+    },
+    {
+      "start": "2026-12-16T10:03:28.654Z",
+      "end": "2026-12-16T10:03:28.967Z",
+      "question": "各项目怎么样了？",
+      "observations": [
+        {
+          "observation": {
+            "project": "A",
+            "issue": "COW-1",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.364Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3"
+          },
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.803Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "B",
+            "issue": "COW-2",
+            "status": "in_progress",
+            "updatedAt": "2026-12-16T10:03:27.351Z",
+            "lastEventAt": "2026-12-16T10:03:27.800Z",
+            "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+            "artifact": null,
+            "artifactVerified": false,
+            "usage": null,
+            "pending": null,
+            "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a"
+          },
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "owner": false,
+          "count": 0,
+          "sha": null,
+          "comments": [],
+          "runs": [
+            {
+              "id": "456733f2-3089-4377-80e3-25a701e217d8",
+              "status": "running",
+              "started": "2026-12-16T10:03:26.823Z",
+              "finished": null
+            }
+          ]
+        },
+        {
+          "observation": {
+            "project": "C",
+            "issue": "COW-3",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "artifactVerified": true,
+            "usage": null,
+            "pending": null,
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+          },
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "owner": false,
+          "count": 0,
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "comments": [
+            "14a35809-e51d-41c3-9ff6-61eca304d265"
+          ],
+          "runs": [
+            {
+              "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+              "status": "succeeded",
+              "started": "2026-12-16T10:03:26.867Z",
+              "finished": "2026-12-16T10:03:27.937Z"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "project": "A",
+          "issue": "COW-1",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.364Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "artifact": null,
+          "evidence": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "B",
+          "issue": "COW-2",
+          "reportedStatus": "in_progress",
+          "status": "in_progress",
+          "updatedAt": "2026-12-16T10:03:27.351Z",
+          "lastEventAt": "2026-12-16T10:03:27.800Z",
+          "runId": "456733f2-3089-4377-80e3-25a701e217d8",
+          "artifact": null,
+          "evidence": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        },
+        {
+          "project": "C",
+          "issue": "COW-3",
+          "reportedStatus": "done",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+          "usage": null,
+          "alerts": [],
+          "pending": null,
+          "next": null,
+          "blockedBy": null
+        }
+      ]
+    }
+  ],
+  "final": {
+    "start": "2026-12-16T10:15:26.085Z",
+    "end": "2026-12-16T10:15:26.209Z",
+    "question": "各项目怎么样了？",
+    "observations": [
+      {
+        "observation": {
+          "project": "A",
+          "issue": "COW-1",
+          "status": "in_review",
+          "updatedAt": "2026-12-16T10:03:36.995Z",
+          "lastEventAt": "2026-12-16T10:03:34.347Z",
+          "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+          "artifact": "draft-2.md",
+          "artifactVerified": true,
+          "usage": {
+            "input": 43,
+            "output": 11
+          },
+          "pending": "客户稿待终审",
+          "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24"
+        },
+        "actor": null,
+        "owner": true,
+        "stage": "approval",
+        "count": 0,
+        "sha": "c0b424a48d8f408b19f39a2aead405e574589715a40a4191ef4abee07f76e66f",
+        "comments": [
+          "3543ec27-98c3-4712-9873-2bbe762e69c2",
+          "0483a64d-4508-452e-9683-6021431f560a",
+          "3ec576b1-2e9b-4628-9a56-d54673316ead",
+          "3992bebd-eada-423f-b432-2f35e8dccd24"
+        ],
+        "runs": [
+          {
+            "id": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+            "status": "succeeded",
+            "started": "2026-12-16T10:03:36.417Z",
+            "finished": "2026-12-16T10:03:37.031Z"
+          },
+          {
+            "id": "6a386efd-6159-4320-bb47-4c3e68ac8754",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:35.576Z",
+            "finished": "2026-12-16T10:03:36.190Z"
+          },
+          {
+            "id": "bad619bf-1126-4521-a03d-c48fd92e6592",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:34.510Z",
+            "finished": "2026-12-16T10:03:35.350Z"
+          },
+          {
+            "id": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:26.803Z",
+            "finished": "2026-12-16T10:03:34.250Z"
+          }
+        ]
+      },
+      {
+        "observation": {
+          "project": "B",
+          "issue": "COW-2",
+          "status": "in_review",
+          "updatedAt": "2026-12-16T10:03:38.655Z",
+          "lastEventAt": "2026-12-16T10:03:34.351Z",
+          "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+          "artifact": "draft-3.md",
+          "artifactVerified": true,
+          "usage": {
+            "input": 46,
+            "output": 11
+          },
+          "pending": "返工超限待处理",
+          "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5"
+        },
+        "actor": null,
+        "owner": true,
+        "stage": "review",
+        "count": 3,
+        "sha": "3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+        "comments": [
+          "bb6da577-e8a3-423a-a648-05cd6e117122",
+          "8d240b18-7095-405a-9559-b4438f3b3945",
+          "41b6ce1e-3a13-42b0-8df0-86329ba62eca",
+          "262bd901-526f-494f-b983-972f47bbea8a",
+          "034145b1-fbc2-4637-94d5-693f825145cf",
+          "d1b128b2-3372-4514-a11b-0bb8658b5ad5"
+        ],
+        "runs": [
+          {
+            "id": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+            "status": "succeeded",
+            "started": "2026-12-16T10:03:38.147Z",
+            "finished": "2026-12-16T10:03:38.723Z"
+          },
+          {
+            "id": "928e06e4-a632-490b-9d01-9072deb35a83",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:37.309Z",
+            "finished": "2026-12-16T10:03:38.006Z"
+          },
+          {
+            "id": "74c0a4f0-3dcd-459c-8799-89739f103c46",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:36.411Z",
+            "finished": "2026-12-16T10:03:37.096Z"
+          },
+          {
+            "id": "646e194d-0989-4f01-8cdc-5db449a3b90a",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:35.581Z",
+            "finished": "2026-12-16T10:03:36.194Z"
+          },
+          {
+            "id": "b3c5b785-3e6b-4249-933b-e0ff6e867d1b",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:34.522Z",
+            "finished": "2026-12-16T10:03:35.349Z"
+          },
+          {
+            "id": "456733f2-3089-4377-80e3-25a701e217d8",
+            "status": "cancelled",
+            "started": "2026-12-16T10:03:26.823Z",
+            "finished": "2026-12-16T10:03:34.248Z"
+          }
+        ]
+      },
+      {
+        "observation": {
+          "project": "C",
+          "issue": "COW-3",
+          "status": "done",
+          "updatedAt": "2026-12-16T10:03:27.879Z",
+          "lastEventAt": "2026-12-16T10:03:27.877Z",
+          "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "artifact": "draft-1.md",
+          "artifactVerified": true,
+          "usage": null,
+          "pending": null,
+          "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265"
+        },
+        "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+        "owner": false,
+        "count": 0,
+        "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+        "comments": [
+          "14a35809-e51d-41c3-9ff6-61eca304d265"
+        ],
+        "runs": [
+          {
+            "id": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "status": "succeeded",
+            "started": "2026-12-16T10:03:26.867Z",
+            "finished": "2026-12-16T10:03:27.937Z"
+          }
+        ]
+      }
+    ],
+    "result": [
+      {
+        "project": "A",
+        "issue": "COW-1",
+        "reportedStatus": "in_review",
+        "status": "in_review",
+        "updatedAt": "2026-12-16T10:03:36.995Z",
+        "lastEventAt": "2026-12-16T10:03:34.347Z",
+        "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+        "artifact": "draft-2.md",
+        "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+        "usage": {
+          "input": 43,
+          "output": 11
+        },
+        "alerts": [],
+        "pending": "客户稿待终审",
+        "next": null,
+        "blockedBy": null
+      },
+      {
+        "project": "B",
+        "issue": "COW-2",
+        "reportedStatus": "in_review",
+        "status": "in_review",
+        "updatedAt": "2026-12-16T10:03:38.655Z",
+        "lastEventAt": "2026-12-16T10:03:34.351Z",
+        "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+        "artifact": "draft-3.md",
+        "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+        "usage": {
+          "input": 46,
+          "output": 11
+        },
+        "alerts": [],
+        "pending": "返工超限待处理",
+        "next": null,
+        "blockedBy": null
+      },
+      {
+        "project": "C",
+        "issue": "COW-3",
+        "reportedStatus": "done",
+        "status": "done",
+        "updatedAt": "2026-12-16T10:03:27.879Z",
+        "lastEventAt": "2026-12-16T10:03:27.877Z",
+        "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+        "artifact": "draft-1.md",
+        "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+        "usage": null,
+        "alerts": [],
+        "pending": null,
+        "next": null,
+        "blockedBy": null
+      }
+    ]
+  },
+  "waiting": [
+    {
+      "project": "A",
+      "issue": "COW-1",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:36.995Z",
+      "lastEventAt": "2026-12-16T10:03:34.347Z",
+      "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+      "artifact": "draft-2.md",
+      "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+      "usage": {
+        "input": 43,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "客户稿待终审",
+      "next": null,
+      "blockedBy": null
+    },
+    {
+      "project": "B",
+      "issue": "COW-2",
+      "reportedStatus": "in_review",
+      "status": "in_review",
+      "updatedAt": "2026-12-16T10:03:38.655Z",
+      "lastEventAt": "2026-12-16T10:03:34.351Z",
+      "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+      "artifact": "draft-3.md",
+      "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+      "usage": {
+        "input": 46,
+        "output": 11
+      },
+      "alerts": [],
+      "pending": "返工超限待处理",
+      "next": null,
+      "blockedBy": null
+    }
+  ],
+  "projects": [
+    {
+      "job": {
+        "id": "A",
+        "project": "f859e21d-1773-442c-8401-cba1c65ba9d9",
+        "pm": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+        "review": "80e0fbcc-5163-46bf-b4d6-4b97b1187c6f",
+        "issue": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+        "identifier": "COW-1",
+        "source": "cc59001c6be1d919b6969f1fb11a71a460cea0b088153492d6b0af8189049989",
+        "key": "23fd9d13f8b55a66f1f50e9c57015ce4ad8a87610aa2c0f69843ac4841b70238",
+        "order": "请整理本周周报",
+        "kind": "weekly",
+        "anonymous": 404
+      },
+      "records": [
+        {
+          "role": "pm",
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "run": "d99fc166-7374-41f8-b18f-f64e69374ea8",
+          "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+          "round": 1,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:27.752Z",
+          "isolation": {
+            "pid": 75120,
+            "mode": "extract",
+            "bytes": 125,
+            "inputSha256": "cc59001c6be1d919b6969f1fb11a71a460cea0b088153492d6b0af8189049989",
+            "outputSha256": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "风险优先",
+          "plan": {
+            "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+            "ready": [
+              "draft",
+              "scope"
+            ]
+          },
+          "inference": {
+            "input": 43,
+            "output": 11,
+            "started": "2026-12-16T10:03:28.174Z",
+            "ended": "2026-12-16T10:03:34.049Z",
+            "name": "一层"
+          },
+          "sha": "dbe96363a7dc10989d63b15e36a50bccfeaa6d53a7ffa54c1af1f73abd407438",
+          "decision": "done",
+          "comment": "内部稿 v1 dbe96363a7dc10989d63b15e36a50bccfeaa6d53a7ffa54c1af1f73abd407438",
+          "prepared": "2026-12-16T10:03:34.068Z"
+        },
+        {
+          "role": "pm",
+          "actor": "ac9e3f53-73bc-4eff-8b0d-5b68f7975014",
+          "run": "6a386efd-6159-4320-bb47-4c3e68ac8754",
+          "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+          "round": 2,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:35.979Z",
+          "isolation": {
+            "pid": 75166,
+            "mode": "extract",
+            "bytes": 125,
+            "inputSha256": "cc59001c6be1d919b6969f1fb11a71a460cea0b088153492d6b0af8189049989",
+            "outputSha256": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "风险优先",
+          "sha": "c0b424a48d8f408b19f39a2aead405e574589715a40a4191ef4abee07f76e66f",
+          "decision": "done",
+          "comment": "内部稿 v2 c0b424a48d8f408b19f39a2aead405e574589715a40a4191ef4abee07f76e66f",
+          "prepared": "2026-12-16T10:03:36.046Z"
+        },
+        {
+          "role": "review",
+          "actor": "80e0fbcc-5163-46bf-b4d6-4b97b1187c6f",
+          "run": "bad619bf-1126-4521-a03d-c48fd92e6592",
+          "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+          "round": 1,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:35.084Z",
+          "isolation": {
+            "pid": 75149,
+            "mode": "extract",
+            "bytes": 125,
+            "inputSha256": "cc59001c6be1d919b6969f1fb11a71a460cea0b088153492d6b0af8189049989",
+            "outputSha256": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "风险优先",
+          "accepted": false,
+          "sha": "dbe96363a7dc10989d63b15e36a50bccfeaa6d53a7ffa54c1af1f73abd407438",
+          "decision": "in_progress",
+          "comment": "退回，补原件编号。 v1 dbe96363a7dc10989d63b15e36a50bccfeaa6d53a7ffa54c1af1f73abd407438",
+          "prepared": "2026-12-16T10:03:35.152Z"
+        },
+        {
+          "role": "review",
+          "actor": "80e0fbcc-5163-46bf-b4d6-4b97b1187c6f",
+          "run": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+          "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+          "round": 2,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:36.840Z",
+          "isolation": {
+            "pid": 75182,
+            "mode": "extract",
+            "bytes": 125,
+            "inputSha256": "cc59001c6be1d919b6969f1fb11a71a460cea0b088153492d6b0af8189049989",
+            "outputSha256": "8f26ff3a3017d4dbd59b8124ac27f2f7242e0c2ba3e7dd1e91428699dcc318f3",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "风险优先",
+          "accepted": true,
+          "sha": "c0b424a48d8f408b19f39a2aead405e574589715a40a4191ef4abee07f76e66f",
+          "decision": "done",
+          "comment": "有原件出处，等待人工。 v2 c0b424a48d8f408b19f39a2aead405e574589715a40a4191ef4abee07f76e66f",
+          "prepared": "2026-12-16T10:03:36.907Z"
+        }
+      ],
+      "meter": {
+        "task": "0410fbf8-b3a1-48b5-bef2-15615247582c",
+        "budget": 2048,
+        "known": 54,
+        "total": 54,
+        "reserved": 0,
+        "modelCalls": 1,
+        "writes": 4,
+        "pending": [],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "usage": {
+        "input": 43,
+        "output": 11,
+        "started": "2026-12-16T10:03:28.174Z",
+        "ended": "2026-12-16T10:03:34.049Z",
+        "name": "一层"
+      }
+    },
+    {
+      "job": {
+        "id": "B",
+        "project": "26c8a315-c65f-4961-a994-f7b922842b23",
+        "pm": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+        "review": "066c60f3-e3cd-438b-9a0e-949448a98616",
+        "issue": "e035651d-a92c-451f-93c4-0d53bbebc016",
+        "identifier": "COW-2",
+        "source": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+        "key": "af73cc03edde8d19ed7110983023de726acb2bf6548ff16b983be9ba7623c121",
+        "order": "请提炼客户案例",
+        "kind": "case",
+        "anonymous": 404
+      },
+      "records": [
+        {
+          "role": "pm",
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "run": "456733f2-3089-4377-80e3-25a701e217d8",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 1,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:27.749Z",
+          "isolation": {
+            "pid": 75119,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "plan": {
+            "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+            "ready": [
+              "draft"
+            ]
+          },
+          "inference": {
+            "input": 46,
+            "output": 11,
+            "started": "2026-12-16T10:03:28.171Z",
+            "ended": "2026-12-16T10:03:34.049Z",
+            "name": "箱码"
+          },
+          "sha": "9858c911e7387bf563ff7aa4ebc1df8ff1fb09a2d360f31dd5a10b388aacabb9",
+          "decision": "done",
+          "comment": "内部稿 v1 9858c911e7387bf563ff7aa4ebc1df8ff1fb09a2d360f31dd5a10b388aacabb9",
+          "prepared": "2026-12-16T10:03:34.071Z"
+        },
+        {
+          "role": "pm",
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "run": "646e194d-0989-4f01-8cdc-5db449a3b90a",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 2,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:35.988Z",
+          "isolation": {
+            "pid": 75167,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "sha": "3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "decision": "done",
+          "comment": "内部稿 v2 3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "prepared": "2026-12-16T10:03:36.050Z"
+        },
+        {
+          "role": "pm",
+          "actor": "a6f4bec7-777b-4842-89ae-cfcbf1074cce",
+          "run": "928e06e4-a632-490b-9d01-9072deb35a83",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 3,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:37.773Z",
+          "isolation": {
+            "pid": 75194,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "sha": "3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "decision": "done",
+          "comment": "内部稿 v3 3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "prepared": "2026-12-16T10:03:37.859Z"
+        },
+        {
+          "role": "review",
+          "actor": "066c60f3-e3cd-438b-9a0e-949448a98616",
+          "run": "b3c5b785-3e6b-4249-933b-e0ff6e867d1b",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 1,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:35.084Z",
+          "isolation": {
+            "pid": 75150,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "accepted": false,
+          "sha": "9858c911e7387bf563ff7aa4ebc1df8ff1fb09a2d360f31dd5a10b388aacabb9",
+          "decision": "in_progress",
+          "comment": "退回，补原件编号。 v1 9858c911e7387bf563ff7aa4ebc1df8ff1fb09a2d360f31dd5a10b388aacabb9",
+          "prepared": "2026-12-16T10:03:35.151Z"
+        },
+        {
+          "role": "review",
+          "actor": "066c60f3-e3cd-438b-9a0e-949448a98616",
+          "run": "74c0a4f0-3dcd-459c-8799-89739f103c46",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 2,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:36.870Z",
+          "isolation": {
+            "pid": 75183,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "accepted": false,
+          "sha": "3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "decision": "in_progress",
+          "comment": "退回，补原件编号。 v2 3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "prepared": "2026-12-16T10:03:36.946Z"
+        },
+        {
+          "role": "review",
+          "actor": "066c60f3-e3cd-438b-9a0e-949448a98616",
+          "run": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+          "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+          "round": 3,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:38.541Z",
+          "isolation": {
+            "pid": 75202,
+            "mode": "extract",
+            "bytes": 143,
+            "inputSha256": "8d231af8c50cd3f96ba0e4c5dde58187718aa6d71f403826211a4e7120744e98",
+            "outputSha256": "f292494071eac280e3f8b47e47adde539a12c55ab67da4f767c713e3f039ba6a",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "流程优先",
+          "accepted": false,
+          "sha": "3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "decision": "in_progress",
+          "comment": "退回，补原件编号。 v3 3804651c30981b0b65ce51c6f02ebb1cf734a1d68cf93b102ec11955bfe7f13d",
+          "prepared": "2026-12-16T10:03:38.605Z"
+        }
+      ],
+      "meter": {
+        "task": "e035651d-a92c-451f-93c4-0d53bbebc016",
+        "budget": 2048,
+        "known": 57,
+        "total": 57,
+        "reserved": 0,
+        "modelCalls": 1,
+        "writes": 6,
+        "pending": [],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "usage": {
+        "input": 46,
+        "output": 11,
+        "started": "2026-12-16T10:03:28.171Z",
+        "ended": "2026-12-16T10:03:34.049Z",
+        "name": "箱码"
+      }
+    },
+    {
+      "job": {
+        "id": "C",
+        "project": "fc80ede9-026e-4db1-a884-c2ad6e6f36da",
+        "pm": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+        "review": null,
+        "issue": "68678b4e-3b44-4250-b2a2-5be5f56ac76a",
+        "identifier": "COW-3",
+        "source": "cb29ee0785064bf22cb2eec7869106af4e4b37b70a1b5e2fc81a09d99db33428",
+        "key": "795bd8eb17f5a999b3dd6b260982d6fd461254527e64c0615f55fc3023c3e9e2",
+        "order": "请开展内部调研",
+        "kind": "research",
+        "anonymous": 404
+      },
+      "records": [
+        {
+          "role": "pm",
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "run": "264c479f-cd52-4fd8-8277-562f3e321642",
+          "task": "68678b4e-3b44-4250-b2a2-5be5f56ac76a",
+          "round": 1,
+          "peerStatus": 404,
+          "started": "2026-12-16T10:03:27.750Z",
+          "isolation": {
+            "pid": 75118,
+            "mode": "extract",
+            "bytes": 122,
+            "inputSha256": "cb29ee0785064bf22cb2eec7869106af4e4b37b70a1b5e2fc81a09d99db33428",
+            "outputSha256": "e8165b61705307a24973ecefcb15210384c4cdd03773fd72faf36f956f0e4a1c",
+            "checks": {
+              "peerRead": "ERR_ACCESS_DENIED",
+              "peerWrite": "ERR_ACCESS_DENIED",
+              "inputWrite": "ERR_ACCESS_DENIED",
+              "outputDirectory": "ERR_ACCESS_DENIED",
+              "extraOutput": "ERR_ACCESS_DENIED",
+              "exec": "ERR_ACCESS_DENIED",
+              "loopback": "EPERM",
+              "environmentKeys": 0
+            }
+          },
+          "preference": "先列差异",
+          "sha": "0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "decision": "done",
+          "comment": "内部稿 v1 0ada1643810d4eaec99d84e08e94a5118b613a2a6afc44d02d00fad6d3a7ab64",
+          "prepared": "2026-12-16T10:03:27.814Z"
+        }
+      ],
+      "meter": {
+        "task": "68678b4e-3b44-4250-b2a2-5be5f56ac76a",
+        "budget": 2048,
+        "known": 0,
+        "total": 0,
+        "reserved": 0,
+        "modelCalls": 0,
+        "writes": 1,
+        "pending": [],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "usage": null
+    }
+  ],
+  "handoff": {
+    "role": "handoff",
+    "agent": "160df4d0-1ae8-4085-89e5-4e8967e39d04",
+    "issue": "3bd11c88-f990-41ed-b66b-4c579989264a",
+    "identifier": "COW-4",
+    "record": {
+      "role": "handoff",
+      "actor": "160df4d0-1ae8-4085-89e5-4e8967e39d04",
+      "run": "94703b71-a8eb-4cba-a7ba-e8a404145d51",
+      "task": "3bd11c88-f990-41ed-b66b-4c579989264a",
+      "round": 1,
+      "peerStatus": 404,
+      "started": "2026-12-16T10:03:39.455Z",
+      "history": [
+        {
+          "project": "fc80ede9-026e-4db1-a884-c2ad6e6f36da",
+          "key": "preference",
+          "value": "先列差异",
+          "ref": "C2",
+          "source": "cb29ee0785064bf22cb2eec7869106af4e4b37b70a1b5e2fc81a09d99db33428",
+          "scope": "project",
+          "confirmed": true,
+          "actor": "5410de04-64b6-43e7-bc50-0b8a3e47f008",
+          "at": "2026-12-16T10:03:27.799Z"
+        },
+        {
+          "key": "preference",
+          "scope": "project",
+          "project": "fc80ede9-026e-4db1-a884-c2ad6e6f36da",
+          "ref": "C3",
+          "source": "本次模拟校正",
+          "previous": "C2",
+          "confirmed": true,
+          "value": "先写结论",
+          "actor": "160df4d0-1ae8-4085-89e5-4e8967e39d04",
+          "at": "2026-12-16T10:03:39.456Z"
+        }
+      ],
+      "decision": "done",
+      "comment": "已接手并校正偏好，沿用记录 C2，本期限制未继承。",
+      "prepared": "2026-12-16T10:03:39.458Z"
+    },
+    "status": "done",
+    "meter": {
+      "task": "3bd11c88-f990-41ed-b66b-4c579989264a",
+      "budget": 2048,
+      "known": 0,
+      "total": 0,
+      "reserved": 0,
+      "modelCalls": 0,
+      "writes": 1,
+      "pending": [],
+      "blocked": false,
+      "escalations": 0,
+      "modelStop": null,
+      "writeStop": null
+    },
+    "comment": "83798413-3908-4522-a953-c5a54c91e1f5"
+  },
+  "limited": {
+    "role": "limited",
+    "agent": "13d48c14-e404-42c0-af6b-6d2b0ce496b7",
+    "issue": "593eaa82-2de5-45cc-a2c4-6ed7bab54726",
+    "identifier": "COW-5",
+    "record": {
+      "role": "limited",
+      "actor": "13d48c14-e404-42c0-af6b-6d2b0ce496b7",
+      "run": "f753fe58-e0fc-4dcf-b198-87cf1d77fca1",
+      "task": "593eaa82-2de5-45cc-a2c4-6ed7bab54726",
+      "round": 1,
+      "peerStatus": 404,
+      "started": "2026-12-16T10:03:40.442Z",
+      "budget": {
+        "task": "593eaa82-2de5-45cc-a2c4-6ed7bab54726",
+        "budget": 10,
+        "known": 0,
+        "total": 0,
+        "reserved": 0,
+        "modelCalls": 0,
+        "writes": 0,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "budget",
+        "writeStop": null
+      },
+      "decision": "blocked",
+      "comment": "调用前已拦截预算不足，等待一次集中复核。",
+      "prepared": "2026-12-16T10:03:40.447Z"
+    },
+    "status": "blocked",
+    "meter": {
+      "task": "593eaa82-2de5-45cc-a2c4-6ed7bab54726",
+      "budget": 10,
+      "known": 0,
+      "total": 0,
+      "reserved": 0,
+      "modelCalls": 0,
+      "writes": 1,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": "budget",
+      "writeStop": null
+    },
+    "comment": "e9865aa6-896c-44ab-8d82-645e28be61c7"
+  },
+  "overlap": 5875,
+  "at": "2026-12-16T10:15:26.403Z",
+  "portfolio": {
+    "views": [
+      {
+        "instruction": "各项目怎么样了？",
+        "results": [
+          {
+            "project": "A",
+            "issue": "COW-6",
+            "reportedStatus": "cancelled",
+            "status": "cancelled",
+            "updatedAt": "2026-12-16T10:08:59.692Z",
+            "lastEventAt": "2026-12-16T10:08:59.692Z",
+            "runId": null,
+            "artifact": null,
+            "evidence": "7f877f24-1c5f-45ef-bb1d-ee2a5171ec5f",
+            "usage": null,
+            "alerts": [],
+            "pending": null,
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "A",
+            "issue": "COW-7",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:11:11.524Z",
+            "lastEventAt": "2026-12-16T10:11:11.045Z",
+            "runId": null,
+            "artifact": "scheduled-30b217a5-fbc3-4d35-881d-fefb03160319.md",
+            "evidence": "87f8cbaa-5436-49f4-b63d-edcb0a147998",
+            "usage": null,
+            "alerts": [],
+            "pending": "客户稿待终审",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "C",
+            "issue": "COW-5",
+            "reportedStatus": "blocked",
+            "status": "blocked",
+            "updatedAt": "2026-12-16T10:03:40.606Z",
+            "lastEventAt": "2026-12-16T10:03:40.504Z",
+            "runId": null,
+            "artifact": null,
+            "evidence": "e9865aa6-896c-44ab-8d82-645e28be61c7",
+            "usage": null,
+            "alerts": [],
+            "pending": "预算待复核",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "C",
+            "issue": "COW-4",
+            "reportedStatus": "done",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:39.532Z",
+            "lastEventAt": "2026-12-16T10:03:39.532Z",
+            "runId": null,
+            "artifact": "preference-C3",
+            "evidence": "83798413-3908-4522-a953-c5a54c91e1f5",
+            "usage": null,
+            "alerts": [],
+            "pending": null,
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "B",
+            "issue": "COW-2",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:03:38.655Z",
+            "lastEventAt": "2026-12-16T10:03:34.351Z",
+            "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+            "artifact": "draft-3.md",
+            "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+            "usage": {
+              "input": 46,
+              "output": 11
+            },
+            "alerts": [],
+            "pending": "返工超限待处理",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "A",
+            "issue": "COW-1",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:03:36.995Z",
+            "lastEventAt": "2026-12-16T10:03:34.347Z",
+            "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+            "artifact": "draft-2.md",
+            "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+            "usage": {
+              "input": 43,
+              "output": 11
+            },
+            "alerts": [],
+            "pending": "客户稿待终审",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "C",
+            "issue": "COW-3",
+            "reportedStatus": "done",
+            "status": "done",
+            "updatedAt": "2026-12-16T10:03:27.879Z",
+            "lastEventAt": "2026-12-16T10:03:27.877Z",
+            "runId": "264c479f-cd52-4fd8-8277-562f3e321642",
+            "artifact": "draft-1.md",
+            "evidence": "14a35809-e51d-41c3-9ff6-61eca304d265",
+            "usage": null,
+            "alerts": [],
+            "pending": null,
+            "next": null,
+            "blockedBy": null
+          }
+        ]
+      },
+      {
+        "instruction": "谁在等我？",
+        "results": [
+          {
+            "project": "A",
+            "issue": "COW-7",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:11:11.524Z",
+            "lastEventAt": "2026-12-16T10:11:11.045Z",
+            "runId": null,
+            "artifact": "scheduled-30b217a5-fbc3-4d35-881d-fefb03160319.md",
+            "evidence": "87f8cbaa-5436-49f4-b63d-edcb0a147998",
+            "usage": null,
+            "alerts": [],
+            "pending": "客户稿待终审",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "C",
+            "issue": "COW-5",
+            "reportedStatus": "blocked",
+            "status": "blocked",
+            "updatedAt": "2026-12-16T10:03:40.606Z",
+            "lastEventAt": "2026-12-16T10:03:40.504Z",
+            "runId": null,
+            "artifact": null,
+            "evidence": "e9865aa6-896c-44ab-8d82-645e28be61c7",
+            "usage": null,
+            "alerts": [],
+            "pending": "预算待复核",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "B",
+            "issue": "COW-2",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:03:38.655Z",
+            "lastEventAt": "2026-12-16T10:03:34.351Z",
+            "runId": "328dd00e-178a-4b6c-8a93-4c7bea59b307",
+            "artifact": "draft-3.md",
+            "evidence": "d1b128b2-3372-4514-a11b-0bb8658b5ad5",
+            "usage": {
+              "input": 46,
+              "output": 11
+            },
+            "alerts": [],
+            "pending": "返工超限待处理",
+            "next": null,
+            "blockedBy": null
+          },
+          {
+            "project": "A",
+            "issue": "COW-1",
+            "reportedStatus": "in_review",
+            "status": "in_review",
+            "updatedAt": "2026-12-16T10:03:36.995Z",
+            "lastEventAt": "2026-12-16T10:03:34.347Z",
+            "runId": "a724ad81-f4e8-45c3-b545-9ea18e7325d2",
+            "artifact": "draft-2.md",
+            "evidence": "3992bebd-eada-423f-b432-2f35e8dccd24",
+            "usage": {
+              "input": 43,
+              "output": 11
+            },
+            "alerts": [],
+            "pending": "客户稿待终审",
+            "next": null,
+            "blockedBy": null
+          }
+        ]
+      },
+      {
+        "instruction": "哪些没有新进展？",
+        "results": []
+      }
+    ],
+    "checked": "2026-12-16T10:15:26.718Z",
+    "reassigned": [
+      "928e06e4-a632-490b-9d01-9072deb35a83",
+      "74c0a4f0-3dcd-459c-8799-89739f103c46",
+      "646e194d-0989-4f01-8cdc-5db449a3b90a",
+      "6a386efd-6159-4320-bb47-4c3e68ac8754",
+      "b3c5b785-3e6b-4249-933b-e0ff6e867d1b",
+      "bad619bf-1126-4521-a03d-c48fd92e6592",
+      "456733f2-3089-4377-80e3-25a701e217d8",
+      "d99fc166-7374-41f8-b18f-f64e69374ea8"
+    ],
+    "occurrences": 1
+  }
+}

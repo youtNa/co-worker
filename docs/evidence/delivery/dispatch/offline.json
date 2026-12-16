@@ -1,0 +1,150 @@
+{
+  "at": "2026-12-16T05:11:43.102Z",
+  "node": "v24.16.0",
+  "mode": "offline mock, no Paperclip or network",
+  "sources": {
+    "routine.mjs": "98b3106c7037470942efd60ce0b51a44436298bcd15358bb01b5fb4b4f267a0b",
+    "verify-routine-offline.mjs": "2cda10d996b5a0fe335b074f6c86511097f4a4e91b8ed42d656b4707df400a2f",
+    "baseline.json": "a7f35681ce43535fb3b2a70b5c6ccdfe852332a68c0881450055731e85606b7a"
+  },
+  "receipts": {
+    "dispatch/receipt.json": "c96e8a482b9cef46fbd7531169ae7c1876e86ba76b7d576b540ca38e41d24764",
+    "dispatch/routine.json": "ceede118b2f36579c9c91fb40ff2dcb95158fb1144a528b0bd7fb96dd5d267a3"
+  },
+  "originalsUnchanged": true,
+  "results": [
+    {
+      "label": "first",
+      "expectedIssue": "week-1",
+      "linkedIssue": "week-1",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-1",
+          "status": "todo"
+        },
+        {
+          "method": "PATCH",
+          "id": "week-1",
+          "status": "done",
+          "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "todo"
+      },
+      "savedIssue": "week-1"
+    },
+    {
+      "label": "stale",
+      "expectedIssue": "week-2",
+      "linkedIssue": "week-1",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-1",
+          "status": "done"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "todo"
+      },
+      "savedIssue": "week-1"
+    },
+    {
+      "label": "collision",
+      "expectedIssue": "week-2",
+      "linkedIssue": "week-2",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-2",
+          "status": "todo"
+        },
+        {
+          "method": "PATCH",
+          "id": "week-2",
+          "status": "done",
+          "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "done"
+      },
+      "savedIssue": "week-1",
+      "error": "EEXIST routine-result.json"
+    },
+    {
+      "label": "missing",
+      "expectedIssue": "week-2",
+      "linkedIssue": "week-2",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-2",
+          "status": "todo"
+        },
+        {
+          "method": "PATCH",
+          "id": "week-2",
+          "status": "blocked",
+          "comment": "## 缺件或校验异常\n\n- sample/library.pptx\n\n## 可恢复文件\n\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "blocked"
+      },
+      "savedIssue": "week-2"
+    },
+    {
+      "label": "changed",
+      "expectedIssue": "week-2",
+      "linkedIssue": "week-2",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-2",
+          "status": "todo"
+        },
+        {
+          "method": "PATCH",
+          "id": "week-2",
+          "status": "blocked",
+          "comment": "## 缺件或校验异常\n\n- v2/page-2.png\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "blocked"
+      },
+      "savedIssue": "week-2"
+    },
+    {
+      "label": "complete",
+      "expectedIssue": "week-2",
+      "linkedIssue": "week-2",
+      "calls": [
+        {
+          "method": "GET",
+          "id": "week-2",
+          "status": "todo"
+        },
+        {
+          "method": "PATCH",
+          "id": "week-2",
+          "status": "done",
+          "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）"
+        }
+      ],
+      "tasks": {
+        "week-1": "done",
+        "week-2": "done"
+      },
+      "savedIssue": "week-2"
+    }
+  ]
+}

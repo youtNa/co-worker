@@ -1,0 +1,202 @@
+--- a/scripts/runtime-lab/scheduler.mjs
++++ b/scripts/runtime-lab/scheduler.mjs
+@@ -33,13 +33,17 @@
+   active.get(job.id)?.child.kill('SIGKILL');
+ }
+ 
++// Persist the receipt with the exit event. Publication and recovery do not charge again.
++function account(job, attempt, tokens) {
++  if (!Object.hasOwn(job.receipts, attempt)) job.receipts[attempt] = tokens;
++  const values = Object.values(job.receipts);
++  job.known = values.reduce((n, value) => n + (value ?? 0), 0);
++  job.tokens = values.includes(null) ? null : job.known;
++}
++
+ function check(job) {
+   const now = Date.now();
+   const report = evaluate(job.events, job.limits, now);
+-  // A crashed worker or an absent meter makes the total unknown, even if
+-  // the observed lower bound already warrants stopping.
+-  job.tokens = job.events.length ? report.tokens : null;
+-  job.known = job.events.reduce((n,e) => n + (e.tokens ?? 0), 0);
+   const reasons = report.alerts;
+   if (job.events.slice(-2).filter(e => e.error).length === 2 && !reasons.includes('repeat')) {
+     reasons.push('consecutive');
+@@ -67,14 +71,17 @@
+   }
+   if (!replay && job.fault === 'after-publish') process.kill(process.pid, 'SIGKILL');
+   job.versions.push({file, hash});
+-  job.feedback.splice(0, consumed);
++  job.applied.push(...job.feedback.splice(0, consumed));
+   job.events.push({at:Date.now(), progress:true, tokens});
+   delete job.prepared;
+   delete job.inflight;
+-  const done = job.versions.length === job.steps && !job.feedback.length;
++  // A revision may exceed the planned step count. An exact limit forbids
++  // further attempts, but the final result itself is still within budget.
++  const complete = job.versions.length >= job.steps && !job.feedback.length;
++  const done = complete && job.known <= job.limits.tokens && job.events.length <= job.limits.rounds;
+   job.state = done ? 'done' : 'running';
+   record('commit', job, {file, hash, tokens, created, replay, consumed, done});
+-  check(job);
++  if (!done) check(job);
+ }
+ 
+ function launch(job) {
+@@ -82,7 +89,8 @@
+   const version = job.versions.length + 1;
+   const {mode='ok', ms=60, tokens=null} = job.plan[attempt - 1] ?? {};
+   const file = job.id + '-' + attempt + '.part';
+-  const io = {file, id:job.id, version, feedback:[...job.feedback], mode, ms, tokens};
++  const pending = job.feedback.length;
++  const io = {file, id:job.id, version, feedback:[...job.applied,...job.feedback], mode, ms, tokens};
+   const child = fork(new URL('./step.mjs', import.meta.url), [JSON.stringify(io)]);
+   const run = {child, beats:0, tokens:null};
+   active.set(job.id, run);
+@@ -95,7 +103,9 @@
+   });
+   child.on('close', (code, signal) => {
+     active.delete(job.id);
+-    record('exit', job, {pid:child.pid, code, signal, beats:run.beats, tokens:run.tokens});
++    account(job, attempt, run.tokens);
++    record('exit', job, {pid:child.pid, attempt, code, signal, beats:run.beats,
++      tokens:run.tokens, known:job.known, total:job.tokens});
+     if (job.state !== 'running' || !check(job)) return dispatch();
+     if (code !== 0) {
+       const error = signal ?? String(code);
+@@ -107,7 +117,7 @@
+     } else {
+       const text = readFileSync(file, 'utf8');
+       job.prepared = {file:job.id + '-v' + version + '.md', hash:digest(text), text,
+-        tokens:run.tokens, consumed:io.feedback.length};
++        tokens:run.tokens, consumed:pending};
+       record('prepare', job, {file:job.prepared.file, hash:job.prepared.hash});
+       commit(job);
+     }
+@@ -160,7 +170,8 @@
+     commit(job, true);
+   } else if (job.inflight) {
+     const {file, attempt} = job.inflight;
+-    job.events.push({at:Date.now(), error:'interrupted', tokens:null});
++    account(job, attempt, null);
++    job.events.push({at:Date.now(), error:'interrupted', tokens:job.receipts[attempt]});
+     delete job.inflight;
+     alert(job, 'interrupted', {file, attempt, pending:job.feedback.length});
+     check(job);
+@@ -175,7 +186,8 @@
+   const job = jobs.find(j => j.id === id);
+   if (op === 'add' && !job && /^[a-z]+$/.test(id)) {
+     const item = {id, priority:'normal', plan:[], policy:{}, steps:1, ...data,
+-      state:'queued', attempt:0, feedback:[], versions:[], events:[], alerts:[]};
++      state:'queued', attempt:0, feedback:[], applied:[], versions:[], events:[], alerts:[],
++      receipts:{}, known:0, tokens:null};
+     jobs.push(item);
+     record('enqueue', item, {priority:item.priority, steps:item.steps, occupied:active.size});
+   } else if (op === 'cancel' && ['queued','running','paused','waiting'].includes(job?.state)) {
+--- a/scripts/runtime-lab/verify.mjs
++++ b/scripts/runtime-lab/verify.mjs
+@@ -80,6 +80,8 @@
+       assert.equal(launches.length,job.attempt);
+       assert(launches.every(e => e.slots<=2));
+       assert.equal(events.filter(e => e.id===job.id && e.event==='commit').length,job.versions.length);
++      assert.equal(events.filter(e => e.id===job.id && e.event==='commit' && e.done).length,
++        Number(job.state==='done'), 'commit and terminal state disagree');
+       for (const v of job.versions) {
+         if (job.reason !== 'invalid-version') assert.equal(digest(read(path(v.file))),v.hash);
+       }
+@@ -93,6 +95,80 @@
+ }
+ 
+ const hold = {mode:'hold'};
++await scenario('feedback',async ({add,send,wait,shutdown,boot,snapshot,path}) => {
++  add('feedback',{steps:1,policy:{rounds:4},
++    plan:[{...hold,tokens:2},{tokens:3},{tokens:4},{tokens:5}]});
++  await wait('writing','feedback');
++  send('feedback','feedback',{text:'remove quote'});
++  await wait('feedback','feedback');
++  send('release','feedback');
++  assert.equal((await wait('commit','feedback')).done,false);
++  const revised = await wait('commit','feedback',2);
++  assert.equal(revised.done,true,'revision did not finish after pending feedback');
++  assert.equal(revised.consumed,1);
++  await shutdown();
++  await boot();
++  const {jobs,events} = snapshot();
++  const job = jobs.feedback;
++  assert.equal(job.state,'done');
++  assert.equal(job.attempt,2);
++  assert.equal(job.tokens,5);
++  assert.deepEqual(job.feedback,[]);
++  assert.deepEqual(job.applied,['remove quote']);
++  assert(!events.some(e=>e.event==='stop'));
++  assert.equal(read(path('feedback-v2.md')),'feedback v2\nremove quote\n');
++  assert(!existsSync(path('feedback-v3.md')));
++  return {attempts:job.attempt,tokens:job.tokens,consumed:revised.consumed,state:job.state};
++});
++
++await scenario('exact',async ({add,wait,shutdown,boot,snapshot}) => {
++  add('exact',{steps:1,policy:{tokens:10},plan:[{tokens:10}]});
++  add('over',{steps:1,policy:{tokens:10},plan:[{tokens:11}]});
++  add('last',{steps:1,policy:{rounds:1}});
++  const commit = await wait('commit','exact');
++  assert.equal(commit.done,true,'exact budget rejected completed work');
++  assert.equal((await wait('commit','over')).done,false);
++  assert.equal((await wait('stop','over')).reason,'budget');
++  assert.equal((await wait('commit','last')).done,true);
++  await shutdown();
++  await boot();
++  const {jobs:{exact,over,last},events} = snapshot();
++  assert.equal(exact.state,'done','exact budget contradicted commit');
++  assert.equal(exact.tokens,10);
++  assert.equal(last.state,'done');
++  assert.equal(over.state,'blocked');
++  assert.equal(over.tokens,11);
++  assert(!events.some(e=>e.id!=='over' && ['stop','alert'].includes(e.event)));
++  for (const job of [exact,over,last]) assert.equal(job.attempt,1);
++  return {exact:exact.state,tokens:exact.tokens,lastRound:last.state,over:over.state,overTokens:over.tokens};
++});
++
++await scenario('conflictcharge',async ({add,shutdown,boot,snapshot,path}) => {
++  add('conflict',{fault:'after-publish',plan:[{tokens:7}]});
++  await shutdown('self');
++  const prepared = snapshot().jobs.conflict;
++  assert.equal(prepared.prepared.tokens,7);
++  assert.equal(prepared.known,7,'published attempt has no recorded usage');
++  const file = path('conflict-v1.md');
++  assert.equal(digest(read(file)),prepared.prepared.hash);
++  writeFileSync(file,'external change\n');
++  await boot();
++  await shutdown();
++  await boot();
++  const {jobs:{conflict},events} = snapshot();
++  assert.equal(conflict.reason,'conflict');
++  assert.equal(conflict.state,'blocked');
++  assert.deepEqual(conflict.receipts,{'1':7});
++  assert.equal(conflict.known,7);
++  assert.equal(conflict.tokens,7);
++  assert.equal(conflict.attempt,1);
++  assert.equal(conflict.versions.length,0);
++  assert.equal(events.find(e=>e.event==='stop').tokens,7);
++  assert.equal(read(file),'external change\n');
++  return {known:conflict.known,tokens:conflict.tokens,attempts:conflict.attempt,
++    state:conflict.state,reason:conflict.reason,reboots:2};
++});
++
+ for (const missing of [false,true]) {
+   await scenario(missing?'missing':'manual',async ({add,send,wait,shutdown,boot,snapshot,path}) => {
+     add('manual',{steps:2,plan:[hold]});
+--- a/scripts/runtime-lab/controls.mjs
++++ b/scripts/runtime-lab/controls.mjs
+@@ -8,6 +8,12 @@
+ const root = mkdtempSync(join(tmpdir(), 'coworker-control-'));
+ const results = [];
+ for (const [name,source,original,replacement,expected] of [
++  ['lost-revision','scheduler.mjs','job.versions.length >= job.steps','job.versions.length === job.steps',
++    'revision did not finish after pending feedback'],
++  ['blocked-at-equality','scheduler.mjs','if (!done) check(job);','check(job);',
++    'exact budget contradicted commit'],
++  ['lost-receipt','scheduler.mjs','account(job, attempt, run.tokens);','if (!job.fault) account(job, attempt, run.tokens);',
++    'published attempt has no recorded usage'],
+   ['same-error-only','scheduler.mjs',"reasons.push('consecutive');",'',
+     'consecutive launched attempt 4 after limit'],
+   ['unknown-bypasses-limit','../policies.mjs','if(known>=limits.tokens)','if(!missing && known>=limits.tokens)',

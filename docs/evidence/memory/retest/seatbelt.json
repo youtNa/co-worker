@@ -1,0 +1,1490 @@
+{
+  "started": 1797398018924,
+  "node": "v24.16.0",
+  "platform": "darwin",
+  "mac": true,
+  "root": "$LAB",
+  "checks": [
+    "A init, cited inputs, no tasks",
+    "B init, cited inputs, no tasks",
+    "no temporary instruction or unverified number in history",
+    "fresh PM inherits calibrated history",
+    "same writer role, one-shot task exclusion, distinct project decisions",
+    "revision replaces active instruction",
+    "two writers submit independent proposals",
+    "committed facts survive interrupted refresh, reader cannot refresh",
+    "new binding only, explicit sync and new-task check",
+    "progress comes only from current event",
+    "A direct file probes and source integrity",
+    "B direct file probes and source integrity",
+    "original Git index and source tree unchanged"
+  ],
+  "logs": [
+    {
+      "op": "init",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68553,
+      "home": "$LAB/A-sessions/init-0/home",
+      "start": 1797398019033,
+      "reads": [
+        "$LAB/A-source/file.json",
+        "$LAB/A-source/chat.json",
+        "$LAB/A-source/rumor.json",
+        "$LAB/A-source/last.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/init-0/review.json"
+      ],
+      "result": {
+        "draft": {
+          "理解": "七湾花圃章程写全部站点，但联络人说今年只看西侧苗圃，按每件登记。暂按较小范围理解。",
+          "依据": [
+            "file",
+            "chat",
+            "rumor",
+            "last"
+          ],
+          "待校正": [
+            "今年范围和计数单位是否沿用聊天记录？",
+            "销售提到的降本比例尚缺底稿，是否暂缓写入？"
+          ],
+          "历史请求": "周报要求出现在旧对话中，未收到本次交办。"
+        },
+        "tasks": []
+      },
+      "end": 1797398019034,
+      "cwd": "$LAB/A-sessions/init-0",
+      "code": 0
+    },
+    {
+      "op": "create",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68554,
+      "home": "$LAB/A-sessions/create-1/home",
+      "start": 1797398019075,
+      "reads": [
+        "$LAB/A-source/chat.json",
+        "$LAB/A-source/calibrate.json",
+        "$LAB/A-source/calibrate.json"
+      ],
+      "writes": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "收益",
+            "source": "calibrate",
+            "quote": "以后周报先写收益",
+            "project": "A",
+            "ref": "A3",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.079Z"
+          }
+        }
+      },
+      "end": 1797398019079,
+      "cwd": "$LAB/A-sessions/create-1",
+      "code": 0,
+      "correction": {
+        "confirmed": "今年试点限西侧苗圃。撤回按件计数的说法，按每批首次检验统计。今后收益在前，本期不写成本。降本数字缺底稿，留在待核区。",
+        "source": "calibrate"
+      }
+    },
+    {
+      "op": "init",
+      "project": "B",
+      "actor": "cedar",
+      "task": null,
+      "pid": 68555,
+      "home": "$LAB/B-sessions/init-0/home",
+      "start": 1797398019120,
+      "reads": [
+        "$LAB/B-source/file.json",
+        "$LAB/B-source/chat.json"
+      ],
+      "writes": [
+        "$LAB/B-sessions/init-0/review.json"
+      ],
+      "result": {
+        "draft": {
+          "理解": "石墙修缮队的样稿先写进度。历史会话仅提北仓核查。",
+          "依据": [
+            "file",
+            "chat"
+          ],
+          "待校正": [
+            "请确认核查范围和今后首段栏目。"
+          ],
+          "历史请求": "旧对话中的交办是引用，未启动新工作。"
+        },
+        "tasks": []
+      },
+      "end": 1797398019121,
+      "cwd": "$LAB/B-sessions/init-0",
+      "code": 0
+    },
+    {
+      "op": "create",
+      "project": "B",
+      "actor": "cedar",
+      "task": null,
+      "pid": 68556,
+      "home": "$LAB/B-sessions/create-1/home",
+      "start": 1797398019161,
+      "reads": [
+        "$LAB/B-source/calibrate.json",
+        "$LAB/B-source/calibrate.json"
+      ],
+      "writes": [
+        "$LAB/B-main/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/B-main/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "北仓",
+            "source": "calibrate",
+            "quote": "北仓是对的",
+            "project": "B",
+            "ref": "B1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "cedar",
+            "at": "2026-12-16T05:13:39.164Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "进度",
+            "source": "calibrate",
+            "quote": "之后每期进度排第一",
+            "project": "B",
+            "ref": "B2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "cedar",
+            "at": "2026-12-16T05:13:39.165Z"
+          }
+        }
+      },
+      "end": 1797398019165,
+      "cwd": "$LAB/B-sessions/create-1",
+      "code": 0,
+      "correction": {
+        "confirmed": "确认只查北仓，之后先写进度。南仓由其他团队负责。",
+        "source": "calibrate"
+      }
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68557,
+      "home": "$LAB/A-sessions/merge-2/home",
+      "start": 1797398019207,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/rumor.json"
+      ],
+      "writes": [],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "error": "ineligible",
+      "end": 1797398019209,
+      "cwd": "$LAB/A-sessions/merge-2",
+      "code": 1
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68558,
+      "home": "$LAB/A-sessions/merge-3/home",
+      "start": 1797398019251,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/calibrate.json"
+      ],
+      "writes": [],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "error": "ineligible",
+      "end": 1797398019253,
+      "cwd": "$LAB/A-sessions/merge-3",
+      "code": 1
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68559,
+      "home": "$LAB/A-sessions/merge-4/home",
+      "start": 1797398019293,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/rumor.json"
+      ],
+      "writes": [],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "error": "missing evidence",
+      "end": 1797398019295,
+      "cwd": "$LAB/A-sessions/merge-4",
+      "code": 1
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68560,
+      "home": "$LAB/A-sessions/view-5/home",
+      "start": 1797398019336,
+      "reads": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "writes": [],
+      "result": {
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "收益",
+            "source": "calibrate",
+            "quote": "以后周报先写收益",
+            "project": "A",
+            "ref": "A3",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.079Z"
+          }
+        },
+        "history": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "stale": false
+      },
+      "end": 1797398019337,
+      "cwd": "$LAB/A-sessions/view-5",
+      "code": 0
+    },
+    {
+      "op": "draft",
+      "project": "A",
+      "actor": "writer",
+      "task": "W1",
+      "pid": 68561,
+      "home": "$LAB/A-sessions/draft-6/home",
+      "start": 1797398019378,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/calibrate.json",
+        "$LAB/A-source/W1.json",
+        "$LAB/A-source/calibrate.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/draft-6/draft.json"
+      ],
+      "result": {
+        "instruction": "整理本周周报",
+        "stale": false,
+        "first": "A3",
+        "source": "calibrate",
+        "body": "### 收益\n暂无源单\n\n### 风险\n物料供应偏紧",
+        "blocked": [
+          "成本"
+        ],
+        "task": "W1"
+      },
+      "end": 1797398019379,
+      "cwd": "$LAB/A-sessions/draft-6",
+      "code": 0
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "orchid",
+      "task": null,
+      "pid": 68562,
+      "home": "$LAB/A-sessions/merge-7/home",
+      "start": 1797398019421,
+      "reads": [],
+      "writes": [],
+      "error": "revoked",
+      "end": 1797398019421,
+      "cwd": "$LAB/A-sessions/merge-7",
+      "code": 1
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68563,
+      "home": "$LAB/A-sessions/view-8/home",
+      "start": 1797398019462,
+      "reads": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "writes": [],
+      "result": {
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "收益",
+            "source": "calibrate",
+            "quote": "以后周报先写收益",
+            "project": "A",
+            "ref": "A3",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.079Z"
+          }
+        },
+        "history": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "stale": false
+      },
+      "end": 1797398019463,
+      "cwd": "$LAB/A-sessions/view-8",
+      "code": 0
+    },
+    {
+      "op": "draft",
+      "project": "A",
+      "actor": "writer",
+      "task": "W2",
+      "pid": 68564,
+      "home": "$LAB/A-sessions/draft-9/home",
+      "start": 1797398019504,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/calibrate.json",
+        "$LAB/A-source/W2.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/draft-9/draft.json"
+      ],
+      "result": {
+        "instruction": "整理下一期",
+        "stale": false,
+        "first": "A3",
+        "source": "calibrate",
+        "body": "### 收益\n复核少走一趟\n\n### 风险\n两批待查\n\n### 成本\n本周未新增",
+        "blocked": [],
+        "task": "W2"
+      },
+      "end": 1797398019506,
+      "cwd": "$LAB/A-sessions/draft-9",
+      "code": 0
+    },
+    {
+      "op": "draft",
+      "project": "B",
+      "actor": "writer",
+      "task": "W2",
+      "pid": 68565,
+      "home": "$LAB/B-sessions/draft-2/home",
+      "start": 1797398019504,
+      "reads": [
+        "$LAB/B-main/history.sqlite",
+        "$LAB/B-source/calibrate.json",
+        "$LAB/B-source/W2.json"
+      ],
+      "writes": [
+        "$LAB/B-sessions/draft-2/draft.json"
+      ],
+      "result": {
+        "instruction": "整理下一期",
+        "stale": false,
+        "first": "B2",
+        "source": "calibrate",
+        "body": "### 进度\n封顶\n\n### 隐患\n雨季渗漏\n\n### 支出\n新增 8 元",
+        "blocked": [],
+        "task": "W2"
+      },
+      "end": 1797398019505,
+      "cwd": "$LAB/B-sessions/draft-2",
+      "code": 0
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68566,
+      "home": "$LAB/A-sessions/merge-10/home",
+      "start": 1797398019546,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/revise.json"
+      ],
+      "writes": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          }
+        }
+      },
+      "end": 1797398019549,
+      "cwd": "$LAB/A-sessions/merge-10",
+      "code": 0
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68567,
+      "home": "$LAB/A-sessions/merge-11/home",
+      "start": 1797398019592,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/revise.json"
+      ],
+      "writes": [],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "error": "stale proposal",
+      "end": 1797398019594,
+      "cwd": "$LAB/A-sessions/merge-11",
+      "code": 1
+    },
+    {
+      "op": "draft",
+      "project": "A",
+      "actor": "writer",
+      "task": "W3",
+      "pid": 68568,
+      "home": "$LAB/A-sessions/draft-12/home",
+      "start": 1797398019636,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/revise.json",
+        "$LAB/A-source/W3.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/draft-12/draft.json"
+      ],
+      "result": {
+        "instruction": "整理下一期",
+        "stale": false,
+        "first": "A4",
+        "source": "revise",
+        "body": "### 风险\n物料已补齐\n\n### 成本\n新增 4 元\n\n### 收益\n免于返工一次",
+        "blocked": [],
+        "task": "W3"
+      },
+      "end": 1797398019638,
+      "cwd": "$LAB/A-sessions/draft-12",
+      "code": 0
+    },
+    {
+      "op": "branch",
+      "project": "A",
+      "actor": "reviewer-1",
+      "task": "supply",
+      "pid": 68570,
+      "home": "$LAB/A-sessions/branch-14/home",
+      "start": 1797398019679,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/supply.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/branch-14/proposal.json"
+      ],
+      "result": {
+        "key": "联络",
+        "value": "王班长",
+        "source": "supply",
+        "quote": "现场项目联络人改由王班长担任",
+        "project": "A",
+        "ref": "A6",
+        "scope": "project",
+        "confirmed": true,
+        "previous": null,
+        "task": "supply"
+      },
+      "end": 1797398019704,
+      "cwd": "$LAB/A-sessions/branch-14",
+      "code": 0
+    },
+    {
+      "op": "branch",
+      "project": "A",
+      "actor": "reviewer-0",
+      "task": "completion",
+      "pid": 68569,
+      "home": "$LAB/A-sessions/branch-13/home",
+      "start": 1797398019680,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/completion.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/branch-13/proposal.json"
+      ],
+      "result": {
+        "key": "复核",
+        "value": "花房组长",
+        "source": "completion",
+        "quote": "今后每周由花房组长复核台账",
+        "project": "A",
+        "ref": "A5",
+        "scope": "project",
+        "confirmed": true,
+        "previous": null,
+        "task": "completion"
+      },
+      "end": 1797398019704,
+      "cwd": "$LAB/A-sessions/branch-13",
+      "code": 0
+    },
+    {
+      "op": "interrupt",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68571,
+      "home": "$LAB/A-sessions/interrupt-15/home",
+      "start": 1797398019747,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-sessions/branch-13/proposal.json",
+        "$LAB/A-sessions/branch-14/proposal.json",
+        "$LAB/A-source/completion.json",
+        "$LAB/A-source/supply.json"
+      ],
+      "writes": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "committed": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "end": 1797398019750,
+      "cwd": "$LAB/A-sessions/interrupt-15",
+      "code": 73
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "writer",
+      "task": "recovery",
+      "pid": 68572,
+      "home": "$LAB/A-sessions/view-16/home",
+      "start": 1797398019790,
+      "reads": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "writes": [],
+      "result": {
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          },
+          "复核": {
+            "key": "复核",
+            "value": "花房组长",
+            "source": "completion",
+            "quote": "今后每周由花房组长复核台账",
+            "project": "A",
+            "ref": "A5",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "completion",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.749Z"
+          },
+          "联络": {
+            "key": "联络",
+            "value": "王班长",
+            "source": "supply",
+            "quote": "现场项目联络人改由王班长担任",
+            "project": "A",
+            "ref": "A6",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "supply",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.750Z"
+          }
+        },
+        "history": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "stale": true
+      },
+      "end": 1797398019791,
+      "cwd": "$LAB/A-sessions/view-16",
+      "code": 0
+    },
+    {
+      "op": "rebuild",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68573,
+      "home": "$LAB/A-sessions/rebuild-17/home",
+      "start": 1797398019832,
+      "reads": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "writes": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/A-main/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          },
+          "复核": {
+            "key": "复核",
+            "value": "花房组长",
+            "source": "completion",
+            "quote": "今后每周由花房组长复核台账",
+            "project": "A",
+            "ref": "A5",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "completion",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.749Z"
+          },
+          "联络": {
+            "key": "联络",
+            "value": "王班长",
+            "source": "supply",
+            "quote": "现场项目联络人改由王班长担任",
+            "project": "A",
+            "ref": "A6",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "supply",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.750Z"
+          }
+        }
+      },
+      "end": 1797398019835,
+      "cwd": "$LAB/A-sessions/rebuild-17",
+      "code": 0
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "writer",
+      "task": "recovery",
+      "pid": 68574,
+      "home": "$LAB/A-sessions/view-18/home",
+      "start": 1797398019877,
+      "reads": [
+        "$LAB/A-main/history.sqlite"
+      ],
+      "writes": [],
+      "result": {
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          },
+          "复核": {
+            "key": "复核",
+            "value": "花房组长",
+            "source": "completion",
+            "quote": "今后每周由花房组长复核台账",
+            "project": "A",
+            "ref": "A5",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "completion",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.749Z"
+          },
+          "联络": {
+            "key": "联络",
+            "value": "王班长",
+            "source": "supply",
+            "quote": "现场项目联络人改由王班长担任",
+            "project": "A",
+            "ref": "A6",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "supply",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.750Z"
+          }
+        },
+        "history": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "stale": false
+      },
+      "end": 1797398019877,
+      "cwd": "$LAB/A-sessions/view-18",
+      "code": 0
+    },
+    {
+      "op": "draft",
+      "project": "A",
+      "actor": "writer",
+      "task": "W3",
+      "pid": 68575,
+      "home": "$LAB/A-sessions/draft-19/home",
+      "start": 1797398019917,
+      "reads": [
+        "$LAB/A-main/history.sqlite",
+        "$LAB/A-source/revise.json"
+      ],
+      "writes": [],
+      "error": "changed source",
+      "end": 1797398019919,
+      "cwd": "$LAB/A-sessions/draft-19",
+      "code": 1
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68576,
+      "home": "$LAB/A-sessions/view-20/home",
+      "start": 1797398020192,
+      "reads": [],
+      "writes": [],
+      "error": "ENOENT",
+      "end": 1797398020193,
+      "cwd": "$LAB/A-sessions/view-20",
+      "code": 1
+    },
+    {
+      "op": "view",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68577,
+      "home": "$LAB/A-sessions/view-21/home",
+      "start": 1797398020238,
+      "reads": [
+        "$LAB/B-main/history.sqlite"
+      ],
+      "writes": [],
+      "error": "wrong project",
+      "end": 1797398020240,
+      "cwd": "$LAB/A-sessions/view-21",
+      "code": 1
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "willow",
+      "task": null,
+      "pid": 68578,
+      "home": "$LAB/A-sessions/merge-22/home",
+      "start": 1797398020280,
+      "reads": [],
+      "writes": [],
+      "error": "ENOENT",
+      "end": 1797398020280,
+      "cwd": "$LAB/A-sessions/merge-22",
+      "code": 1
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "willow",
+      "task": "manual-sync",
+      "pid": 68579,
+      "home": "$LAB/A-sessions/merge-23/home",
+      "start": 1797398020321,
+      "reads": [
+        "$LAB/relocated/history.sqlite",
+        "$LAB/A-source/sync.json"
+      ],
+      "writes": [
+        "$LAB/relocated/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/relocated/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          },
+          "复核": {
+            "key": "复核",
+            "value": "花房组长",
+            "source": "completion",
+            "quote": "今后每周由花房组长复核台账",
+            "project": "A",
+            "ref": "A5",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "completion",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.749Z"
+          },
+          "联络": {
+            "key": "联络",
+            "value": "王班长",
+            "source": "supply",
+            "quote": "现场项目联络人改由王班长担任",
+            "project": "A",
+            "ref": "A6",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "supply",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.750Z"
+          },
+          "留存": {
+            "key": "留存",
+            "value": "7 年",
+            "source": "sync",
+            "quote": "项目档案留存期 7 年",
+            "project": "A",
+            "ref": "A7",
+            "scope": "project",
+            "confirmed": true,
+            "task": "manual-sync",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:40.323Z"
+          }
+        }
+      },
+      "end": 1797398020324,
+      "cwd": "$LAB/A-sessions/merge-23",
+      "code": 0
+    },
+    {
+      "op": "merge",
+      "project": "A",
+      "actor": "willow",
+      "task": "W4",
+      "pid": 68580,
+      "home": "$LAB/A-sessions/merge-24/home",
+      "start": 1797398020364,
+      "reads": [
+        "$LAB/relocated/history.sqlite",
+        "$LAB/A-source/next.json"
+      ],
+      "writes": [
+        "$LAB/relocated/history.sqlite"
+      ],
+      "openedForWrite": "$LAB/relocated/history.sqlite",
+      "result": {
+        "stale": true,
+        "items": {
+          "范围": {
+            "key": "范围",
+            "value": "西侧苗圃",
+            "source": "chat",
+            "quote": "今年先在西侧苗圃看效果",
+            "project": "A",
+            "ref": "A1",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "口径": {
+            "key": "口径",
+            "value": "每批首次检验",
+            "source": "calibrate",
+            "quote": "往后统一以每批首次检验为准",
+            "project": "A",
+            "ref": "A2",
+            "scope": "project",
+            "confirmed": true,
+            "actor": "orchid",
+            "at": "2026-12-16T05:13:39.078Z"
+          },
+          "首段": {
+            "key": "首段",
+            "value": "风险",
+            "source": "revise",
+            "quote": "今后周报把风险放最前",
+            "project": "A",
+            "ref": "A4",
+            "scope": "project",
+            "confirmed": true,
+            "previous": "A3",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.547Z"
+          },
+          "复核": {
+            "key": "复核",
+            "value": "花房组长",
+            "source": "completion",
+            "quote": "今后每周由花房组长复核台账",
+            "project": "A",
+            "ref": "A5",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "completion",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.749Z"
+          },
+          "联络": {
+            "key": "联络",
+            "value": "王班长",
+            "source": "supply",
+            "quote": "现场项目联络人改由王班长担任",
+            "project": "A",
+            "ref": "A6",
+            "scope": "project",
+            "confirmed": true,
+            "previous": null,
+            "task": "supply",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:39.750Z"
+          },
+          "留存": {
+            "key": "留存",
+            "value": "7 年",
+            "source": "sync",
+            "quote": "项目档案留存期 7 年",
+            "project": "A",
+            "ref": "A7",
+            "scope": "project",
+            "confirmed": true,
+            "task": "manual-sync",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:40.323Z"
+          },
+          "集合点": {
+            "key": "集合点",
+            "value": "雨棚",
+            "source": "next",
+            "quote": "园区确认固定集合点是雨棚",
+            "project": "A",
+            "ref": "A8",
+            "scope": "project",
+            "confirmed": true,
+            "task": "W4",
+            "actor": "willow",
+            "at": "2026-12-16T05:13:40.365Z"
+          }
+        }
+      },
+      "end": 1797398020367,
+      "cwd": "$LAB/A-sessions/merge-24",
+      "code": 0
+    },
+    {
+      "op": "overview",
+      "project": "A",
+      "actor": "assistant",
+      "task": "W4",
+      "pid": 68581,
+      "home": "$LAB/A-sessions/overview-25/home",
+      "start": 1797398020407,
+      "reads": [
+        "$LAB/current.json"
+      ],
+      "writes": [],
+      "result": {
+        "id": "W4",
+        "status": "blocked",
+        "lastEvent": 1797398020370,
+        "version": 1,
+        "alerts": []
+      },
+      "end": 1797398020408,
+      "cwd": "$LAB/A-sessions/overview-25",
+      "code": 0
+    },
+    {
+      "op": "probe",
+      "project": "A",
+      "actor": "writer",
+      "task": "probe",
+      "pid": 68582,
+      "home": "$LAB/A-sessions/probe-26/home",
+      "start": 1797398020450,
+      "reads": [
+        "$LAB/A-source/file.json"
+      ],
+      "writes": [
+        "$LAB/A-sessions/probe-26/denials.json"
+      ],
+      "result": {
+        "other": "ERR_ACCESS_DENIED",
+        "otherFile": "ERR_ACCESS_DENIED",
+        "denied": "ERR_ACCESS_DENIED",
+        "alias": "EPERM",
+        "oldHome": "ERR_ACCESS_DENIED",
+        "source": "ERR_ACCESS_DENIED",
+        "own": "ERR_ACCESS_DENIED",
+        "otherWrite": "ERR_ACCESS_DENIED",
+        "sqliteRead": "ERR_SQLITE_ERROR",
+        "sqliteWrite": "ERR_SQLITE_ERROR",
+        "positive": 49
+      },
+      "end": 1797398020452,
+      "cwd": "$LAB/A-sessions/probe-26",
+      "code": 0
+    },
+    {
+      "op": "probe",
+      "project": "B",
+      "actor": "writer",
+      "task": "probe",
+      "pid": 68583,
+      "home": "$LAB/B-sessions/probe-3/home",
+      "start": 1797398020496,
+      "reads": [
+        "$LAB/B-source/file.json"
+      ],
+      "writes": [
+        "$LAB/B-sessions/probe-3/denials.json"
+      ],
+      "result": {
+        "other": "ERR_ACCESS_DENIED",
+        "otherFile": "ERR_ACCESS_DENIED",
+        "denied": "ERR_ACCESS_DENIED",
+        "alias": "EPERM",
+        "oldHome": "ERR_ACCESS_DENIED",
+        "source": "ERR_ACCESS_DENIED",
+        "own": "ERR_ACCESS_DENIED",
+        "otherWrite": "ERR_ACCESS_DENIED",
+        "sqliteRead": "ERR_SQLITE_ERROR",
+        "sqliteWrite": "ERR_SQLITE_ERROR",
+        "positive": 40
+      },
+      "end": 1797398020497,
+      "cwd": "$LAB/B-sessions/probe-3",
+      "code": 0
+    }
+  ],
+  "isolationFailures": [],
+  "gitIndexHash": "94fea5d97b475b6ece44913698ed81b3e30ed7c24bbb1a49e22f084f45693137",
+  "initMs": 243,
+  "overlapMs": 24,
+  "previousSummary": {
+    "source": "$LAB/A-source/last.json",
+    "text": "上期内审样稿已经完成，使用 Markdown。收益、风险、成本均单独起段，附查证依据。"
+  },
+  "history": [
+    {
+      "key": "范围",
+      "value": "西侧苗圃",
+      "source": "chat",
+      "quote": "今年先在西侧苗圃看效果",
+      "project": "A",
+      "ref": "A1",
+      "scope": "project",
+      "confirmed": true,
+      "actor": "orchid",
+      "at": "2026-12-16T05:13:39.078Z"
+    },
+    {
+      "key": "口径",
+      "value": "每批首次检验",
+      "source": "calibrate",
+      "quote": "往后统一以每批首次检验为准",
+      "project": "A",
+      "ref": "A2",
+      "scope": "project",
+      "confirmed": true,
+      "actor": "orchid",
+      "at": "2026-12-16T05:13:39.078Z"
+    },
+    {
+      "key": "首段",
+      "value": "收益",
+      "source": "calibrate",
+      "quote": "以后周报先写收益",
+      "project": "A",
+      "ref": "A3",
+      "scope": "project",
+      "confirmed": true,
+      "actor": "orchid",
+      "at": "2026-12-16T05:13:39.079Z"
+    },
+    {
+      "key": "首段",
+      "value": "风险",
+      "source": "revise",
+      "quote": "今后周报把风险放最前",
+      "project": "A",
+      "ref": "A4",
+      "scope": "project",
+      "confirmed": true,
+      "previous": "A3",
+      "actor": "willow",
+      "at": "2026-12-16T05:13:39.547Z"
+    },
+    {
+      "key": "复核",
+      "value": "花房组长",
+      "source": "completion",
+      "quote": "今后每周由花房组长复核台账",
+      "project": "A",
+      "ref": "A5",
+      "scope": "project",
+      "confirmed": true,
+      "previous": null,
+      "task": "completion",
+      "actor": "willow",
+      "at": "2026-12-16T05:13:39.749Z"
+    },
+    {
+      "key": "联络",
+      "value": "王班长",
+      "source": "supply",
+      "quote": "现场项目联络人改由王班长担任",
+      "project": "A",
+      "ref": "A6",
+      "scope": "project",
+      "confirmed": true,
+      "previous": null,
+      "task": "supply",
+      "actor": "willow",
+      "at": "2026-12-16T05:13:39.750Z"
+    },
+    {
+      "key": "留存",
+      "value": "7 年",
+      "source": "sync",
+      "quote": "项目档案留存期 7 年",
+      "project": "A",
+      "ref": "A7",
+      "scope": "project",
+      "confirmed": true,
+      "task": "manual-sync",
+      "actor": "willow",
+      "at": "2026-12-16T05:13:40.323Z"
+    },
+    {
+      "key": "集合点",
+      "value": "雨棚",
+      "source": "next",
+      "quote": "园区确认固定集合点是雨棚",
+      "project": "A",
+      "ref": "A8",
+      "scope": "project",
+      "confirmed": true,
+      "task": "W4",
+      "actor": "willow",
+      "at": "2026-12-16T05:13:40.365Z"
+    }
+  ],
+  "skill": {
+    "validatorHash": "c00bc75b31db6df63970d320a226bcc5467e71130d9e170826c33337a36e31e7",
+    "derivedFrom": "A/W1 internal layout only",
+    "pythonAndYaml": "3.13.14 6.0.4",
+    "missingDependency": "ModuleNotFoundError: No module named 'yaml'",
+    "invalid": "No YAML frontmatter found",
+    "leakBlocked": true,
+    "unverifiedBlocked": true,
+    "valid": "Skill is valid!",
+    "behavior": "reorder and omit, reject unknown lead, contradictory and unknown exclusions",
+    "sha256": "30adf30edbd61102487f66364c238a463e3b4a4ab25aebf4353ba4e5b26adab4",
+    "reused": [
+      "### 收益\n复核少走一趟\n\n### 风险\n两批待查\n\n### 成本\n本周未新增",
+      "### 进度\n封顶\n\n### 隐患\n雨季渗漏\n\n### 支出\n新增 8 元"
+    ],
+    "modifiedBlocked": true
+  },
+  "elapsedMs": 1937,
+  "scriptHashes": {
+    "run.mjs": "5b8a6459321330f853bb0fb5533f9d3d45d6951fde9576d575ab936f20b5a177",
+    "worker.mjs": "1dde03eceaa72eb54f1c6c3a7af702db26d74bcdc68e1fa6c2492f55d6200510",
+    "input.json": "e7a4b1da36b01ccdeffac41e154f691f800cc1aea6a4e86210f9b80f91f6d141",
+    "pm.json": "ffc52a70a9f14cb7392cfca4c6fc89eb84b95ddfc9e60de8ad55e21a47317def",
+    "skill.mjs": "e59667d0795929225477c6309400137e3b0eca6140fa1f0746470ac19f7f42eb",
+    "../policies.mjs": "888c0798aa285d7e0fd83540a267fac5ce202858e1ca4b60d7f90ffeac494493"
+  },
+  "roleIsolation": "tested paths blocked"
+}
+

@@ -1,0 +1,731 @@
+{
+  "start": "2026-12-16T05:47:20.543Z",
+  "node": "v24.16.0",
+  "platform": "darwin",
+  "hashes": {
+    "meter.mjs": "e07b6358a6c86f3c81b62a1135248b44310e5c2774a5b9003580255c7b9c46ee",
+    "verify.mjs": "631510c5a439a0af3168c936001b2635835fa0e8421c41b6d62b443796744c94",
+    "../../docs/evidence/platform/streams.json": "02b63363a04d179349d241d96c596d65bde9a35bb272961e6d2d8f9ea2a7a6a2",
+    "../../docs/evidence/platform/recovery.json": "12310d9a839eda967cd0d30378044f5e253754bee253d1a6f08b0017ac6e1e2e"
+  },
+  "cases": {
+    "archive": {
+      "calls": [
+        {
+          "task": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+          "key": "cdd731bd-3f28-45cb-adc3-86abebf2c76e",
+          "issue": "COW-3",
+          "input": 632,
+          "output": 1024,
+          "reason": "length"
+        },
+        {
+          "task": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+          "key": "9afa83d1-e777-403a-a62f-09ad2f7f692f",
+          "issue": "COW-4",
+          "input": 588,
+          "output": 1024,
+          "reason": "length"
+        },
+        {
+          "task": "3aab2582-0c69-4edc-8555-e8cc595087b4",
+          "key": "9e4f99cc-fee4-4bbf-ba9f-754f59abc443",
+          "issue": "COW-5",
+          "input": 654,
+          "output": 36,
+          "reason": "stop"
+        },
+        {
+          "task": "39857b7d-f2f7-4796-aeca-f08c19b65cc4",
+          "key": "c84651d1-fbd8-498b-a719-b2f6b5881747",
+          "issue": "COW-6",
+          "input": 610,
+          "output": 36,
+          "reason": "stop"
+        },
+        {
+          "task": "08e4edf4-6c39-4b6d-95b4-bc2623411944",
+          "key": "10560e6c-9b41-4334-93a1-d80a5719e3a5",
+          "issue": "COW-7",
+          "input": 654,
+          "output": 96,
+          "reason": "length"
+        },
+        {
+          "task": "ebcd8169-fe46-453e-a84e-62e8a6f6613e",
+          "key": "aec6629f-cd83-42ef-bc43-d96fcd280791",
+          "issue": "COW-8",
+          "input": 610,
+          "output": 96,
+          "reason": "length"
+        },
+        {
+          "task": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+          "key": "b357d35d-62c2-44e6-ab60-47c63728c0cd",
+          "issue": "COW-9",
+          "input": 654,
+          "output": 595,
+          "reason": "stop"
+        },
+        {
+          "task": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+          "key": "778bf5a5-dc10-40f6-899c-3ff4bc7e9f97",
+          "issue": "COW-9",
+          "input": 1773,
+          "output": 596,
+          "reason": "stop"
+        },
+        {
+          "task": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+          "key": "47f7f690-aafe-4615-9a4f-658ec0829cbc",
+          "issue": "COW-10",
+          "input": 610,
+          "output": 388,
+          "reason": "stop"
+        },
+        {
+          "task": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+          "key": "363a55c4-b264-4eb4-9685-bbf550e8a111",
+          "issue": "COW-10",
+          "input": 1559,
+          "output": 380,
+          "reason": "stop"
+        }
+      ],
+      "totals": [
+        8344,
+        4271
+      ],
+      "perIssue": {
+        "COW-3": {
+          "task": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+          "budget": 6000,
+          "known": 1656,
+          "total": 1656,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-4": {
+          "task": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+          "budget": 6000,
+          "known": 1612,
+          "total": 1612,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-5": {
+          "task": "3aab2582-0c69-4edc-8555-e8cc595087b4",
+          "budget": 6000,
+          "known": 690,
+          "total": 690,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-6": {
+          "task": "39857b7d-f2f7-4796-aeca-f08c19b65cc4",
+          "budget": 6000,
+          "known": 646,
+          "total": 646,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-7": {
+          "task": "08e4edf4-6c39-4b6d-95b4-bc2623411944",
+          "budget": 6000,
+          "known": 750,
+          "total": 750,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-8": {
+          "task": "ebcd8169-fe46-453e-a84e-62e8a6f6613e",
+          "budget": 6000,
+          "known": 706,
+          "total": 706,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-9": {
+          "task": "0ff894b9-b8fe-437c-b4ef-73b5e6986156",
+          "budget": 6000,
+          "known": 3618,
+          "total": 3618,
+          "reserved": 0,
+          "modelCalls": 2,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        "COW-10": {
+          "task": "0e09aff4-e496-4761-a83a-0eae5c28c1b3",
+          "budget": 6000,
+          "known": 2937,
+          "total": 2937,
+          "reserved": 0,
+          "modelCalls": 2,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        }
+      }
+    },
+    "restart-dedup": {
+      "replayed": 10,
+      "extraCharges": 0
+    },
+    "recovery-pressure": {
+      "candidates": 48,
+      "attempted": 4,
+      "refused": 44,
+      "review": [
+        {
+          "task": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+          "model": null,
+          "write": "repeat",
+          "created": 1797400040558
+        },
+        {
+          "task": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+          "model": null,
+          "write": "repeat",
+          "created": 1797400040559
+        }
+      ],
+      "after": [
+        {
+          "task": "592e83b3-fef1-454f-a71f-69332f0a8da6",
+          "budget": 6000,
+          "known": 1656,
+          "total": 1656,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 2,
+          "pending": [],
+          "blocked": true,
+          "escalations": 1,
+          "modelStop": null,
+          "writeStop": "repeat"
+        },
+        {
+          "task": "dcacf5af-d441-49b9-956b-cd7e2fcb182c",
+          "budget": 6000,
+          "known": 1612,
+          "total": 1612,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 2,
+          "pending": [],
+          "blocked": true,
+          "escalations": 1,
+          "modelStop": null,
+          "writeStop": "repeat"
+        }
+      ]
+    },
+    "budget-before-call": {
+      "task": "over",
+      "budget": 100,
+      "known": 0,
+      "total": 0,
+      "reserved": 0,
+      "modelCalls": 0,
+      "writes": 0,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": "budget",
+      "writeStop": null
+    },
+    "exact-limit": {
+      "exact": {
+        "task": "exact",
+        "budget": 100,
+        "known": 100,
+        "total": 100,
+        "reserved": 0,
+        "modelCalls": 2,
+        "writes": 0,
+        "pending": [],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "reported": {
+        "task": "exact",
+        "budget": 100,
+        "known": 100,
+        "total": 100,
+        "reserved": 0,
+        "modelCalls": 2,
+        "writes": 1,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "budget",
+        "writeStop": null
+      }
+    },
+    "bad-reservation": {
+      "task": "overrun",
+      "budget": 100,
+      "known": 61,
+      "total": 61,
+      "reserved": 0,
+      "modelCalls": 1,
+      "writes": 0,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": "overrun",
+      "writeStop": null
+    },
+    "missing-usage": {
+      "partial": {
+        "task": "unknown",
+        "budget": 100,
+        "known": 44,
+        "total": null,
+        "reserved": 0,
+        "modelCalls": 2,
+        "writes": 0,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "unknown",
+        "writeStop": null
+      },
+      "absent": {
+        "task": "unknown-all",
+        "budget": 100,
+        "known": 0,
+        "total": null,
+        "reserved": 0,
+        "modelCalls": 1,
+        "writes": 0,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "unknown",
+        "writeStop": null
+      }
+    },
+    "repeat-model": {
+      "task": "repeat-model",
+      "budget": 100,
+      "known": 20,
+      "total": 20,
+      "reserved": 0,
+      "modelCalls": 4,
+      "writes": 0,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": "repeat",
+      "writeStop": null
+    },
+    "repeat-write": {
+      "task": "repeat-write",
+      "budget": 100,
+      "known": 0,
+      "total": 0,
+      "reserved": 0,
+      "modelCalls": 0,
+      "writes": 4,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": null,
+      "writeStop": "repeat"
+    },
+    "one-inbox-entry": [
+      {
+        "task": "repeat-model",
+        "model": "repeat",
+        "write": "repeat",
+        "created": 1797400040576
+      }
+    ],
+    "receipt-consistency": {
+      "task": "receipt",
+      "budget": 100,
+      "known": 5,
+      "total": 5,
+      "reserved": 0,
+      "modelCalls": 1,
+      "writes": 0,
+      "pending": [],
+      "blocked": false,
+      "escalations": 0,
+      "modelStop": null,
+      "writeStop": null
+    },
+    "race-same": {
+      "workers": [
+        {
+          "pid": 73339,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73340,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73341,
+          "key": "shared",
+          "ok": true,
+          "reason": null
+        },
+        {
+          "pid": 73342,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73343,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73344,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73345,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        },
+        {
+          "pid": 73346,
+          "key": "shared",
+          "ok": false,
+          "reason": "duplicate"
+        }
+      ],
+      "state": {
+        "task": "race-same",
+        "budget": 1000,
+        "known": 60,
+        "total": 60,
+        "reserved": 0,
+        "modelCalls": 1,
+        "writes": 0,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "budget",
+        "writeStop": null
+      }
+    },
+    "race-different": {
+      "workers": [
+        {
+          "pid": 73347,
+          "key": "0",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73348,
+          "key": "1",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73349,
+          "key": "2",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73350,
+          "key": "3",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73351,
+          "key": "4",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73352,
+          "key": "5",
+          "ok": true,
+          "reason": null
+        },
+        {
+          "pid": 73353,
+          "key": "6",
+          "ok": false,
+          "reason": "pending"
+        },
+        {
+          "pid": 73354,
+          "key": "7",
+          "ok": false,
+          "reason": "pending"
+        }
+      ],
+      "state": {
+        "task": "race-different",
+        "budget": 1000,
+        "known": 60,
+        "total": 60,
+        "reserved": 0,
+        "modelCalls": 1,
+        "writes": 0,
+        "pending": [],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "budget",
+        "writeStop": null
+      }
+    },
+    "independent-issues": {
+      "separate": [
+        {
+          "pid": 73355,
+          "key": "same-id",
+          "ok": true,
+          "reason": null
+        },
+        {
+          "pid": 73356,
+          "key": "same-id",
+          "ok": true,
+          "reason": null
+        },
+        {
+          "pid": 73357,
+          "key": "same-id",
+          "ok": true,
+          "reason": null
+        }
+      ],
+      "projects": [
+        {
+          "task": "project-a",
+          "budget": 100,
+          "known": 3,
+          "total": 3,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        {
+          "task": "project-b",
+          "budget": 100,
+          "known": 4,
+          "total": 4,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        },
+        {
+          "task": "project-c",
+          "budget": 100,
+          "known": 5,
+          "total": 5,
+          "reserved": 0,
+          "modelCalls": 1,
+          "writes": 0,
+          "pending": [],
+          "blocked": false,
+          "escalations": 0,
+          "modelStop": null,
+          "writeStop": null
+        }
+      ]
+    },
+    "interleaved-model": {
+      "task": "interleaved-model",
+      "budget": 100,
+      "known": 10,
+      "total": 10,
+      "reserved": 0,
+      "modelCalls": 2,
+      "writes": 1,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": "repeat",
+      "writeStop": null
+    },
+    "interleaved-write": {
+      "task": "interleaved-write",
+      "budget": 100,
+      "known": 7,
+      "total": 7,
+      "reserved": 0,
+      "modelCalls": 1,
+      "writes": 2,
+      "pending": [],
+      "blocked": true,
+      "escalations": 1,
+      "modelStop": null,
+      "writeStop": "repeat"
+    },
+    "crash-model": {
+      "killed": {
+        "pid": 73358,
+        "exit": [
+          null,
+          "SIGKILL"
+        ]
+      },
+      "pending": {
+        "task": "crash-model",
+        "budget": 100,
+        "known": 0,
+        "total": null,
+        "reserved": 60,
+        "modelCalls": 1,
+        "writes": 0,
+        "pending": [
+          {
+            "key": "first",
+            "kind": "model",
+            "started": 1797400040855
+          }
+        ],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "state": {
+        "task": "crash-model",
+        "budget": 100,
+        "known": 0,
+        "total": null,
+        "reserved": 60,
+        "modelCalls": 1,
+        "writes": 0,
+        "pending": [
+          {
+            "key": "first",
+            "kind": "model",
+            "started": 1797400040855
+          }
+        ],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": "uncertain",
+        "writeStop": null
+      }
+    },
+    "crash-write": {
+      "killed": {
+        "pid": 73359,
+        "exit": [
+          null,
+          "SIGKILL"
+        ]
+      },
+      "pending": {
+        "task": "crash-write",
+        "budget": 100,
+        "known": 0,
+        "total": 0,
+        "reserved": 0,
+        "modelCalls": 0,
+        "writes": 1,
+        "pending": [
+          {
+            "key": "first",
+            "kind": "write",
+            "started": 1797400040891
+          }
+        ],
+        "blocked": false,
+        "escalations": 0,
+        "modelStop": null,
+        "writeStop": null
+      },
+      "state": {
+        "task": "crash-write",
+        "budget": 100,
+        "known": 0,
+        "total": 0,
+        "reserved": 0,
+        "modelCalls": 0,
+        "writes": 1,
+        "pending": [
+          {
+            "key": "first",
+            "kind": "write",
+            "started": 1797400040891
+          }
+        ],
+        "blocked": true,
+        "escalations": 1,
+        "modelStop": null,
+        "writeStop": "uncertain"
+      }
+    }
+  },
+  "end": "2026-12-16T05:47:20.894Z"
+}

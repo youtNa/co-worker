@@ -1,0 +1,14 @@
+[
+  {
+    "name": "same-error-only",
+    "at": "2026-12-16T00:09:21.532Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: consecutive launched attempt 4 after limit"
+  },
+  {
+    "name": "unknown-bypasses-limit",
+    "at": "2026-12-16T00:09:26.182Z",
+    "status": 1,
+    "failure": "AssertionError [ERR_ASSERTION]: mixed launched attempt 3 after limit"
+  }
+]

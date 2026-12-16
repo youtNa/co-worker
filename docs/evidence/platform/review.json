@@ -1,0 +1,108 @@
+[
+  {
+    "author-1": {
+      "round": 1,
+      "role": "author",
+      "status": "in_progress",
+      "count": 0,
+      "assigned": "e817294e-21d7-4eb0-b4fd-93f5b5152217",
+      "comment": "提交 draft-1.md 独立审核"
+    },
+    "author-2": {
+      "round": 2,
+      "role": "author",
+      "status": "in_progress",
+      "stage": "review",
+      "count": 1,
+      "assigned": "e817294e-21d7-4eb0-b4fd-93f5b5152217",
+      "comment": "提交 draft-2.md 独立审核"
+    },
+    "job": {
+      "mode": "fix",
+      "author": "e817294e-21d7-4eb0-b4fd-93f5b5152217",
+      "reviewer": "e3150eda-5936-46a2-8887-7308adbd395a",
+      "project": "0f34cc86-6c5c-4911-a560-0d5e087891c1",
+      "issue": "d3e9e4df-d01f-481c-a829-edb4946cb6d1"
+    },
+    "reviewer-1": {
+      "round": 1,
+      "role": "reviewer",
+      "status": "in_review",
+      "stage": "review",
+      "count": 0,
+      "assigned": "e3150eda-5936-46a2-8887-7308adbd395a",
+      "comment": "draft-1.md 缺少台账 T-3 的出处，请补充。"
+    },
+    "reviewer-2": {
+      "round": 2,
+      "role": "reviewer",
+      "status": "in_review",
+      "stage": "review",
+      "count": 1,
+      "assigned": "e3150eda-5936-46a2-8887-7308adbd395a",
+      "comment": "已核实 draft-2.md 引用 T-3。"
+    }
+  },
+  {
+    "author-1": {
+      "round": 1,
+      "role": "author",
+      "status": "in_progress",
+      "count": 0,
+      "assigned": "02e905c0-413e-4a98-bfc3-531869836016",
+      "comment": "提交 draft-1.md 独立审核"
+    },
+    "author-2": {
+      "round": 2,
+      "role": "author",
+      "status": "in_progress",
+      "stage": "review",
+      "count": 1,
+      "assigned": "02e905c0-413e-4a98-bfc3-531869836016",
+      "comment": "提交 draft-2.md 独立审核"
+    },
+    "author-3": {
+      "round": 3,
+      "role": "author",
+      "status": "in_progress",
+      "stage": "review",
+      "count": 2,
+      "assigned": "02e905c0-413e-4a98-bfc3-531869836016",
+      "comment": "提交 draft-3.md 独立审核"
+    },
+    "job": {
+      "mode": "escalate",
+      "author": "02e905c0-413e-4a98-bfc3-531869836016",
+      "reviewer": "87d7f711-0876-4190-b449-776bd193a239",
+      "project": "99731a8c-e9ad-439b-8012-a7973030eac7",
+      "issue": "61a9869b-c9d2-429e-a9c9-86b47252c8c5"
+    },
+    "reviewer-1": {
+      "round": 1,
+      "role": "reviewer",
+      "status": "in_review",
+      "stage": "review",
+      "count": 0,
+      "assigned": "87d7f711-0876-4190-b449-776bd193a239",
+      "comment": "draft-1.md 缺少台账 T-3 的出处，请补充。"
+    },
+    "reviewer-2": {
+      "round": 2,
+      "role": "reviewer",
+      "status": "in_review",
+      "stage": "review",
+      "count": 1,
+      "assigned": "87d7f711-0876-4190-b449-776bd193a239",
+      "comment": "draft-2.md 缺少台账 T-3 的出处，请补充。"
+    },
+    "reviewer-3": {
+      "round": 3,
+      "role": "reviewer",
+      "status": "in_review",
+      "stage": "review",
+      "count": 2,
+      "assigned": "87d7f711-0876-4190-b449-776bd193a239",
+      "comment": "draft-3.md 缺少台账 T-3 的出处，请补充。"
+    }
+  }
+]

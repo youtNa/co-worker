@@ -1,0 +1,469 @@
+{
+  "at": "2026-12-16T05:23:08.369Z",
+  "node": "v24.16.0",
+  "mode": "offline mock, no Paperclip or network",
+  "sources": {
+    "routine.mjs": "04242adc9bca17c3dddc3d39ccc7a822dfe29883c0701d47bf403fc70e4e5508",
+    "verify-routine-offline.mjs": "eb6b445786a4a9ac6602303504225abe61fac8ea06d307824b32e94978d91af8",
+    "baseline.json": "a7f35681ce43535fb3b2a70b5c6ccdfe852332a68c0881450055731e85606b7a"
+  },
+  "receipts": {
+    "dispatch/receipt.json": "c96e8a482b9cef46fbd7531169ae7c1876e86ba76b7d576b540ca38e41d24764",
+    "dispatch/routine.json": "ceede118b2f36579c9c91fb40ff2dcb95158fb1144a528b0bd7fb96dd5d267a3",
+    "dispatch/offline.json": "b5ba5d6313da059c763235db982828b026b96bf4f33d89e1839d575f135785fc"
+  },
+  "originalsUnchanged": true,
+  "results": [
+    {
+      "mode": "first",
+      "issue": "00000000-0000-4000-8000-000000000001",
+      "runId": "43be38a4-8cb1-4a81-9008-32396a310f64",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/43be38a4-8cb1-4a81-9008-32396a310f64"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "identifier": "week-1",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "43be38a4-8cb1-4a81-9008-32396a310f64",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:07.467Z",
+        "finished": "2026-12-16T05:23:07.473Z"
+      }
+    },
+    {
+      "mode": "top-level",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "32c02b24-ba40-4b5a-99c9-df7232b832d3",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/32c02b24-ba40-4b5a-99c9-df7232b832d3"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "32c02b24-ba40-4b5a-99c9-df7232b832d3",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:07.536Z",
+        "finished": "2026-12-16T05:23:07.542Z"
+      }
+    },
+    {
+      "mode": "repeat-first",
+      "issue": "00000000-0000-4000-8000-000000000001",
+      "runId": "2d74bb30-7b50-4d2e-b862-d19bbc1ec6c0",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/2d74bb30-7b50-4d2e-b862-d19bbc1ec6c0"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "identifier": "week-1",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "43be38a4-8cb1-4a81-9008-32396a310f64",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:07.467Z",
+        "finished": "2026-12-16T05:23:07.473Z"
+      }
+    },
+    {
+      "mode": "repeat-second",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "e695e49a-6215-4cc5-919c-04beaa29b3e6",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/e695e49a-6215-4cc5-919c-04beaa29b3e6"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "32c02b24-ba40-4b5a-99c9-df7232b832d3",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:07.536Z",
+        "finished": "2026-12-16T05:23:07.542Z"
+      }
+    },
+    {
+      "mode": "no-id",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "d0d811f7-666b-470a-9ec7-76389b41073d",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/d0d811f7-666b-470a-9ec7-76389b41073d"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "conflict",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "bb4d68de-d75f-4128-a496-369ea1413a1f",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/bb4d68de-d75f-4128-a496-369ea1413a1f"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "wrong-agent",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "8477bf08-3588-4dc0-b730-f7a5413868f1",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/8477bf08-3588-4dc0-b730-f7a5413868f1"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "wrong-routine",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "902cd840-7d65-4be7-9c36-697bf58a2867",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/902cd840-7d65-4be7-9c36-697bf58a2867"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "wrong-owner",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "065aee1e-9562-4f99-96ff-065592552003",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/065aee1e-9562-4f99-96ff-065592552003"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "disk-before",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "1a243aa6-8c15-43f5-b811-e72ebb8533ea",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/1a243aa6-8c15-43f5-b811-e72ebb8533ea"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": false,
+      "status": "todo",
+      "commentCount": 0,
+      "saved": null
+    },
+    {
+      "mode": "retry-before",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "2571655b-5d90-4c5b-b0c2-ac98027a606b",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/2571655b-5d90-4c5b-b0c2-ac98027a606b"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "2571655b-5d90-4c5b-b0c2-ac98027a606b",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:08.006Z",
+        "finished": "2026-12-16T05:23:08.010Z"
+      }
+    },
+    {
+      "mode": "disk-after",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "33f45428-c5d9-49e1-b8e9-9a9e4dc4af8f",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/33f45428-c5d9-49e1-b8e9-9a9e4dc4af8f"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": null
+    },
+    {
+      "mode": "no-comment",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "38a7116c-6bcc-464c-aeb4-a87f6e115958",
+      "exit": 1,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/38a7116c-6bcc-464c-aeb4-a87f6e115958"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002/comments"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": null
+    },
+    {
+      "mode": "retry-after",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "1c74e588-01ee-4b61-ace6-be28534132b9",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/1c74e588-01ee-4b61-ace6-be28534132b9"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002/comments"
+        }
+      ],
+      "prepared": true,
+      "status": "done",
+      "commentCount": 1,
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "33f45428-c5d9-49e1-b8e9-9a9e4dc4af8f",
+        "status": "done",
+        "preparedAt": "2026-12-16T05:23:08.072Z",
+        "recoveredAt": "2026-12-16T05:23:08.177Z",
+        "commentId": "f1878e95-821d-4d07-a494-b2e8b047acf2"
+      }
+    },
+    {
+      "mode": "missing",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "6ae19495-ec00-4310-9be7-92425fd0f4fb",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/6ae19495-ec00-4310-9be7-92425fd0f4fb"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "blocked",
+      "commentCount": 1,
+      "unblockDescriptor": {
+        "owner": {
+          "agentId": "fixture"
+        },
+        "action": "等待负责人补齐缺件或核对文件版本，再人工确认复核安排。"
+      },
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n- sample/library.pptx\n\n## 可恢复文件\n\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "6ae19495-ec00-4310-9be7-92425fd0f4fb",
+        "status": "blocked",
+        "preparedAt": "2026-12-16T05:23:08.239Z",
+        "finished": "2026-12-16T05:23:08.244Z"
+      }
+    },
+    {
+      "mode": "repeat-blocked",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "2438dbf5-cff8-477d-b4bc-f70982012736",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/2438dbf5-cff8-477d-b4bc-f70982012736"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "blocked",
+      "commentCount": 1,
+      "unblockDescriptor": {
+        "owner": {
+          "agentId": "fixture"
+        },
+        "action": "等待负责人补齐缺件或核对文件版本，再人工确认复核安排。"
+      },
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n- sample/library.pptx\n\n## 可恢复文件\n\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "6ae19495-ec00-4310-9be7-92425fd0f4fb",
+        "status": "blocked",
+        "preparedAt": "2026-12-16T05:23:08.239Z",
+        "finished": "2026-12-16T05:23:08.244Z"
+      }
+    },
+    {
+      "mode": "changed",
+      "issue": "00000000-0000-4000-8000-000000000002",
+      "runId": "412f1eb0-878c-4bee-b911-1bbaa394e4b9",
+      "exit": 0,
+      "calls": [
+        {
+          "method": "GET",
+          "path": "/api/heartbeat-runs/412f1eb0-878c-4bee-b911-1bbaa394e4b9"
+        },
+        {
+          "method": "GET",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "method": "PATCH",
+          "path": "/api/issues/00000000-0000-4000-8000-000000000002"
+        }
+      ],
+      "prepared": true,
+      "status": "blocked",
+      "commentCount": 1,
+      "unblockDescriptor": {
+        "owner": {
+          "agentId": "fixture"
+        },
+        "action": "等待负责人补齐缺件或核对文件版本，再人工确认复核安排。"
+      },
+      "saved": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "identifier": "week-2",
+        "comment": "## 缺件或校验异常\n\n- v2/page-2.png\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+        "run": "412f1eb0-878c-4bee-b911-1bbaa394e4b9",
+        "status": "blocked",
+        "preparedAt": "2026-12-16T05:23:08.357Z",
+        "finished": "2026-12-16T05:23:08.362Z"
+      }
+    }
+  ]
+}

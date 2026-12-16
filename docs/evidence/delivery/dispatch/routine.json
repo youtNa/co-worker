@@ -1,0 +1,47 @@
+{
+  "id": "f2249b92-c74e-4973-957e-8c856c4fff8f",
+  "project": "0d55ee4f-dcfa-4223-862f-f1fdf0c4a07b",
+  "agent": "43020816-24c9-401f-b088-0adcefaf9cbf",
+  "requested": "我想每周四上午九点上海时间都看到这个文件清单。先在这个测试公司试一次，把模板调整成先列缺件、再列可恢复文件，保持客户文件原样。",
+  "description": "仅盘点本项目合成样页和两版演示。先列缺件，再列可恢复文件。不改原件，禁止外发。",
+  "receiptHash": "c96e8a482b9cef46fbd7531169ae7c1876e86ba76b7d576b540ca38e41d24764",
+  "initialStatus": "active",
+  "schedule": {
+    "initialTriggers": 0,
+    "status": "active",
+    "id": "7deac086-f56c-4fc2-a42e-a85f1eb94c88",
+    "enabled": true,
+    "timezone": "Asia/Shanghai",
+    "cron": "0 9 * * 4",
+    "nextRunAt": "2026-12-17T01:00:00.000Z",
+    "at": "2026-12-16T00:26:45.914Z"
+  },
+  "manual": {
+    "id": "ed09b8a0-6579-43c9-981e-c49eb5ebaa7d",
+    "linkedIssueId": "21bf8a34-8869-4463-b979-256a9bbbb80f",
+    "idempotencyKey": "0d55ee4f-dcfa-4223-862f-f1fdf0c4a07b:trial:2026-12-17T01:00:00.000Z"
+  },
+  "retry": {
+    "id": "ed09b8a0-6579-43c9-981e-c49eb5ebaa7d",
+    "issue": "21bf8a34-8869-4463-b979-256a9bbbb80f"
+  },
+  "result": {
+    "id": "21bf8a34-8869-4463-b979-256a9bbbb80f",
+    "identifier": "COW-12",
+    "comment": "## 缺件或校验异常\n\n无。\n\n## 可恢复文件\n\n- sample/library.pptx （SHA-256 前 12 位 d02997bf291d）\n- sample/page-1.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/library.pptx （SHA-256 前 12 位 62958977f9e9）\n- v1/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v1/page-2.png （SHA-256 前 12 位 2e31ad8f4bca）\n- v1/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v1/page-4.png （SHA-256 前 12 位 89ef8cca0c88）\n- v2/library.pptx （SHA-256 前 12 位 7d53cf8400b8）\n- v2/page-1.png （SHA-256 前 12 位 06dac66b38e0）\n- v2/page-2.png （SHA-256 前 12 位 df3c8167b71e）\n- v2/page-3.png （SHA-256 前 12 位 fdf6e3270d5b）\n- v2/page-4.png （SHA-256 前 12 位 dfa78dd67d98）",
+    "run": "e50327e2-0f57-4d30-a234-c125ccecb76b",
+    "status": "done",
+    "finished": "2026-12-16T00:26:46.439Z"
+  },
+  "commentId": "5df64648-d03f-4ed9-bc83-840fa9c92fd4",
+  "runCount": 1,
+  "stopped": {
+    "status": "paused",
+    "disabled": [
+      "7deac086-f56c-4fc2-a42e-a85f1eb94c88"
+    ],
+    "checkedAt": "2026-12-16T00:26:46.561Z"
+  },
+  "originalsUnchanged": true,
+  "verifiedAt": "2026-12-16T00:26:46.616Z"
+}

@@ -1,0 +1,23 @@
+// Disposable test only. Leave the reviewed package untouched.
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+import {join} from 'node:path';
+const [file]=process.argv.slice(2);
+const runtime=process.env.RUNTIME||join(process.env.HOME,'.cache/codex-runtimes/codex-primary-runtime/dependencies');
+process.env.RUNTIME_NODE_MODULES=join(runtime,'node/node_modules');
+const {importRuntimeModule}=await import(pathToFileURL(join(process.env.SLIDES_SKILL,'container_tools/runtime_helpers.mjs')));
+const {PresentationFile,FileBlob}=await importRuntimeModule('@oai/artifact-tool');
+const initial=readFileSync(file);
+const p=await PresentationFile.importPptx(await FileBlob.load(file));
+const series=deck=>deck.slides.items[2].charts.items[0].series.getItemAt(0);
+const title=deck=>deck.slides.items[0].shapes.items.find(shape=>shape.name==='Title').text;
+assert.deepEqual([...series(p).values],[.25,.15]);
+assert.equal(title(p).toString(),'两家图书馆的跨馆还书试点');
+title(p).replace(title(p).toString(),'内部可编辑性测试');
+series(p).values=[.15,.25];
+const copy=await PresentationFile.importPptx(await PresentationFile.exportPptx(p));
+assert.deepEqual([...series(copy).values],[.15,.25]);
+assert.equal(title(copy).toString(),'内部可编辑性测试');
+assert.deepEqual(readFileSync(file),initial);
+console.log('PASS editable title and chart values after export and reimport, source file unchanged');

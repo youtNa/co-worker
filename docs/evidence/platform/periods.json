@@ -1,0 +1,44 @@
+{
+  "project": "0d55ee4f-dcfa-4223-862f-f1fdf0c4a07b",
+  "agent": "0aeb832d-cf14-430a-82dc-b85e82894838",
+  "id": "7e69a71e-c35d-447a-9c1c-76e1d320d0f2",
+  "workerSha256": "04242adc9bca17c3dddc3d39ccc7a822dfe29883c0701d47bf403fc70e4e5508",
+  "start": "2026-12-16T05:23:32.094Z",
+  "ticks": [
+    {
+      "id": "ff9e2a26-452b-42d3-840f-00695497f934",
+      "triggerId": "05d678f7-a109-4a58-b2fe-7d8581651972",
+      "issue": "8ea6f774-2641-4bb5-89e7-64c67bb3aad1",
+      "name": "COW-13",
+      "run": "063c5d9f-f51d-4dbd-9da1-201ee62adafd",
+      "createdAt": "2026-12-16T05:24:00.032Z",
+      "finished": "2026-12-16T05:24:00.839Z",
+      "status": "done",
+      "comment": "308f8ae7-6551-44b2-8d98-f04c1ff197ed"
+    },
+    {
+      "id": "30f36fce-9ae2-4b31-ace7-c8ebaa4e9061",
+      "triggerId": "05d678f7-a109-4a58-b2fe-7d8581651972",
+      "issue": "a0ec729f-1e8d-451d-af42-8cb6f85f411a",
+      "name": "COW-14",
+      "run": "eaebe2e8-5731-48c7-b828-6b48dd712733",
+      "createdAt": "2026-12-16T05:25:00.025Z",
+      "finished": "2026-12-16T05:25:00.604Z",
+      "status": "done",
+      "comment": "33888619-8c62-44a6-b345-85184a0bb1c1"
+    }
+  ],
+  "trigger": {
+    "id": "05d678f7-a109-4a58-b2fe-7d8581651972",
+    "timezone": "Asia/Shanghai",
+    "cron": "* * * * *",
+    "next": "2026-12-16T05:24:00.000Z"
+  },
+  "stop": {
+    "status": "paused",
+    "disabled": [
+      "05d678f7-a109-4a58-b2fe-7d8581651972"
+    ],
+    "at": "2026-12-16T05:25:01.115Z"
+  }
+}

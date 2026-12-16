@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-16T05:47:20.508Z",
+  "node": "v24.16.0",
+  "hashes": {
+    "meter.mjs": "e07b6358a6c86f3c81b62a1135248b44310e5c2774a5b9003580255c7b9c46ee",
+    "verify.mjs": "631510c5a439a0af3168c936001b2635835fa0e8421c41b6d62b443796744c94",
+    "controls.mjs": "27373d286fa341a9a8b2e253045836ae0def2d430dc04234dec58b79c2db6469"
+  },
+  "results": [
+    {
+      "name": "replay",
+      "status": 1,
+      "reason": "duplicate admitted"
+    },
+    {
+      "name": "write-retry",
+      "status": 1,
+      "reason": "retry leaked"
+    },
+    {
+      "name": "preflight",
+      "status": 1,
+      "reason": "preflight exceeded"
+    },
+    {
+      "name": "masked",
+      "status": 1,
+      "reason": "unknown masked"
+    },
+    {
+      "name": "reason-loss",
+      "status": 1,
+      "reason": "earlier reason lost"
+    },
+    {
+      "name": "race",
+      "status": 1,
+      "reason": "concurrent admission"
+    },
+    {
+      "name": "cross-reset",
+      "status": 1,
+      "reason": "interleaved failure escaped"
+    }
+  ]
+}

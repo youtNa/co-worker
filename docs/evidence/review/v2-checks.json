@@ -1,0 +1,37 @@
+{
+  "checkedUTC": "2026-12-16T00:19:59.475162+00:00",
+  "v1AndInputsUnchanged": true,
+  "sha256": {
+    "delivery/feedback.md": "fa0e7d1808342542f91bf183b6cc1e0b375d9c71ed5a5af0991a526304566a22",
+    "delivery/v2/case-sources.md": "250165e4d4d703c2b3b2a5296191b2589e1aa8c69c2e1dc7add336af455b379a",
+    "delivery/v2/case.md": "ac64d74ad86c0dad0aaca7c11e38aa94ccd96482564598029fe2964cb017595a",
+    "delivery/v2/library.pptx": "7d53cf8400b84107d67b1b4d47ee325a081c58269e1c6bb7b1825042828a7215",
+    "delivery/v2/page-1.png": "06dac66b38e0fc2da52cf3b8cde7d4001d8d8338c059ab11dd083b9e8a64fc7b",
+    "delivery/v2/page-2.png": "df3c8167b71edc5dbaf3256e3fb8e2339a865d4ee1bb27340b85d2a4b6e5613c",
+    "delivery/v2/page-3.png": "fdf6e3270d5bc25643510f4f10210afd317d999f8294f82bb4f3acd7caa6ef75",
+    "delivery/v2/page-4.png": "dfa78dd67d98b61efde553e89ddc0db6902dfe797c27bf3b55748d79b7437733",
+    "delivery/v2/weekly-open.md": "49dc15ca04555c2825d0d5c1fb75e465e738400e4c9cfdb41234b536c84f3a35",
+    "delivery/v2/weekly-sources.md": "e3197152e7dea545529f6c65a99efe1a6615d1c15fc077448e171994fd86d632",
+    "delivery/v2/weekly.md": "5849ff6cb1aade1fa218ae8278a604a828954980a5aeca3619088ead6f1e0d08"
+  },
+  "pptxEntryCount": 52,
+  "changedParts": [
+    "ppt/slides/slide2.xml",
+    "ppt/slides/slide4.xml"
+  ],
+  "verifiedParts": {
+    "ppt/slides/slide1.xml": "7f492763b6b053debc453d663749d2986aaaaca1a391b8bc4ef46953e1f8f2ca",
+    "ppt/slides/slide3.xml": "3d58b7f991e183de08345fea8517b725eb94e9d461ccc940a172fded30ce4265",
+    "ppt/slides/charts/chart1.xml": "b90f5b870913d9d4f3ef46ac36cc2cc098a2b7fb40372065d112dfedb4cf9271",
+    "ppt/slides/charts/embeddings/package.xlsx": "33aaaa1ccf7ca118bad48c1d49afa26a7aa2735159a57f34325bd8e78e95aa90",
+    "ppt/slides/charts/_rels/chart1.xml.rels": "02da5a21724dbf4129f77709b4c2f64765d2d28982587819c396cf14c6a0360e"
+  },
+  "changedPreviewPages": [
+    2,
+    4
+  ],
+  "changedText": {
+    "ppt/slides/slide2.xml": "我们一天怎样处理跨馆还书？ 收书扫码 读者把书交到服务台，我们就逐册扫码。 登记归属馆 系统打印归属馆标签。认不出的书，我们记入人工登记簿。 夜间转运 到了晚上，我们仍用原来的班车把书送回去。",
+    "ppt/slides/slide4.xml": "请馆长拿一本跨馆归还的书，现场试一试 比对编码 请两馆各自查一下，这本书的归属馆编码一致吗？ 试打标签 现在扫一下这本书，服务台的打印机能打出归属馆标签吗？ 模拟漏扫 假设这本书漏扫了，当班馆员该找谁负责处理？"
+  }
+}

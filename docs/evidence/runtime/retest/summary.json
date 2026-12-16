@@ -1,0 +1,212 @@
+{
+  "start": "2026-12-16T05:06:25.565Z",
+  "node": "v24.16.0",
+  "os": "darwin",
+  "sources": {
+    "verify.mjs": "5965d1bd2f453b6808f69a006958212fa7c7b5a9f3d14dbeaba7b2b6712b8dda",
+    "scheduler.mjs": "703a8f222fd403286bfc271c1abd2c4e7e646772c790a85c61561a1824f1f920",
+    "step.mjs": "74dba257cbc39ef015d3ff8ae94aef074642b3fd378d88ec184644355c8769df",
+    "../policies.mjs": "888c0798aa285d7e0fd83540a267fac5ce202858e1ca4b60d7f90ffeac494493"
+  },
+  "cases": {
+    "feedback": {
+      "events": 20,
+      "attempts": 2,
+      "tokens": 5,
+      "consumed": 1,
+      "state": "done"
+    },
+    "exact": {
+      "events": 29,
+      "exact": "done",
+      "tokens": 10,
+      "lastRound": "done",
+      "over": "blocked",
+      "overTokens": 11
+    },
+    "conflictcharge": {
+      "events": 16,
+      "known": 7,
+      "tokens": 7,
+      "attempts": 1,
+      "state": "blocked",
+      "reason": "conflict",
+      "reboots": 2
+    },
+    "manual": {
+      "events": 30,
+      "beforeResume": "waiting",
+      "afterResume": "done",
+      "attempts": 2
+    },
+    "missing": {
+      "events": 27,
+      "beforeResume": "blocked",
+      "afterResume": "blocked",
+      "attempts": 1
+    },
+    "priority": {
+      "events": 44,
+      "urgentWaitToWriteMs": 170,
+      "lowPauseMs": 174,
+      "normalOverlapMs": 425,
+      "order": [
+        "urgent",
+        "high",
+        "low"
+      ]
+    },
+    "cancel": {
+      "events": 47,
+      "reboots": 2,
+      "retained": 1,
+      "postCancelStarts": 0,
+      "exit": "SIGKILL"
+    },
+    "timeout": {
+      "events": 18,
+      "reason": "timeout",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 2,
+      "elapsedMs": 660,
+      "lastProgressAgoMs": 559,
+      "heartbeats": 12,
+      "exit": "SIGKILL"
+    },
+    "stalled": {
+      "events": 18,
+      "reason": "stalled",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 2,
+      "elapsedMs": 542,
+      "lastProgressAgoMs": 435,
+      "heartbeats": 9,
+      "exit": "SIGKILL"
+    },
+    "repeat": {
+      "events": 24,
+      "reason": "repeat",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 3,
+      "elapsedMs": 318,
+      "lastProgressAgoMs": 210,
+      "heartbeats": 0,
+      "exit": 42
+    },
+    "consecutive": {
+      "events": 24,
+      "reason": "consecutive",
+      "tokens": null,
+      "known": 0,
+      "retained": 1,
+      "attempts": 3,
+      "elapsedMs": 239,
+      "lastProgressAgoMs": 137,
+      "heartbeats": 0,
+      "exit": 73
+    },
+    "budget": {
+      "events": 20,
+      "reason": "budget",
+      "tokens": 11,
+      "known": 11,
+      "retained": 2,
+      "attempts": 2,
+      "elapsedMs": 220,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "mixed": {
+      "events": 20,
+      "reason": "budget",
+      "tokens": null,
+      "known": 10,
+      "retained": 2,
+      "attempts": 2,
+      "elapsedMs": 218,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "rounds": {
+      "events": 25,
+      "reason": "rounds",
+      "tokens": null,
+      "known": 0,
+      "retained": 3,
+      "attempts": 3,
+      "elapsedMs": 321,
+      "lastProgressAgoMs": 1,
+      "heartbeats": 0,
+      "exit": 0
+    },
+    "deadline": {
+      "events": 12,
+      "alertAtMs": 403,
+      "deadlineMs": 2500,
+      "completedAfterAlertMs": 116
+    },
+    "worker": {
+      "events": 29,
+      "codes": [
+        73,
+        0,
+        73,
+        0,
+        0
+      ],
+      "versions": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "committed": 3
+    },
+    "restart": {
+      "events": 45,
+      "versions": [
+        1,
+        2,
+        2
+      ],
+      "unchanged": "d1574c02c08de59371ee49eb2a2a2e9c68f9ff9219920ea3a0c4a14da8af9fb8",
+      "feedbackApplied": 1,
+      "pendingStarts": 1,
+      "disconnectedWorkers": 2,
+      "servicePids": [
+        67114,
+        67118,
+        67122
+      ]
+    },
+    "ackgap": {
+      "events": 12,
+      "starts": 1,
+      "versions": 1,
+      "result": "done"
+    },
+    "conflict": {
+      "events": 13,
+      "starts": 1,
+      "versions": 0,
+      "result": "conflict"
+    },
+    "suspend": {
+      "events": 15,
+      "serviceOnly": true,
+      "elapsedToStopMs": 816,
+      "retained": 1
+    }
+  },
+  "end": "2026-12-16T05:06:34.748Z",
+  "traceSha256": "0410bc1061b12c9919d08c8447a7aa45280a15ab723468d0fd569cc47fa3cb32"
+}
